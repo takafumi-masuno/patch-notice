@@ -5633,57 +5633,5 @@
       "model": "claude-sonnet-5-5",
       "generatedAt": "2026-11-07T16:05:31.182Z"
     }
-  },
-  {
-    "id": "0dbabcea6c2d94d9",
-    "source": "kev",
-    "product": "other",
-    "title": "PaperCut NG/MF Unsafe Reflection Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-08-31T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-81578",
-      "CVE-2026-82078"
-    ],
-    "cveCount": 2,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "PaperCut NG/MF に unsafe reflection の脆弱性があり、攻撃者がシステム設定パラメータを操作できるおそれがあります。これにより、アプリケーションのクラスパス上にある任意の Java バイトコードが PaperCut サーバープロセスのセキュリティコンテキストで実行されるおそれがあります。この脆弱性は CVE-2026-81578 と連鎖させることができます(CVE-2026-82078)。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
-  },
-  {
-    "id": "2e404958d11bd295",
-    "source": "kev",
-    "product": "other",
-    "title": "PaperCut NG/MF Missing Authentication for Critical Function Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-08-31T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-81578",
-      "CVE-2026-82078"
-    ],
-    "cveCount": 2,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "PaperCut NG/MF に、重要な機能に対する認証が欠如している脆弱性(CVE-2026-81578)があります。認証されていないリモートの攻撃者が、特定のシステム設定を変更できるおそれがあります。この脆弱性は CVE-2026-82078 と連鎖させることができます。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
   }
 ]
