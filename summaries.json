@@ -683,53 +683,130 @@
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-07T16:05:31.182Z"
   },
-  "7e05094174f977f2": {
-    "hash": "9e74d01962d46f44",
+  "e2ad5d0fb08666a4": {
+    "hash": "b56bcdeb5ff15863",
     "attempts": 1,
-    "text": "BerriAI LiteLLM の MCP Streamable HTTP エンドポイントに不適切な認証の脆弱性(CVE-2026-59822)があります。認証されていない攻撃者が、任意の Bearer トークンを使って認証済みの MCP セッションを確立できるおそれがあります。影響を受ける製品は BerriAI LiteLLM です。",
+    "text": "TYPO3 CMS に、機密情報を含むエラーメッセージが生成される問題(CVE-2026-125160)があります。認証されていないリモートの攻撃者が、アップロード用ストレージのパスを取得し、自身がアップロードしたファイルの公開 URL を特定できるおそれがあります。影響を受ける構成によっては、クロスサイトスクリプティングにつながる可能性があります。",
     "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
+    "generatedAt": "2026-12-01T02:19:17.149Z"
   },
-  "10c6fb453a75e160": {
-    "hash": "b66421bbcd29fe6e",
+  "353ef02b4c99bdba": {
+    "hash": "166877109857b4ae",
     "attempts": 1,
-    "text": "Kludex Starlette に HTTP リクエスト/レスポンススマグリングの脆弱性(CVE-2026-48710)があります。攻撃者がホスト部分にパスを注入し、実際のパスの前に付加できるため、再構築された URL のパスに依存する認証では認証バイパスなどの問題につながるおそれがあります。この脆弱性は CVE-2026-42271 と連鎖させられる可能性があります。",
+    "text": "Rejetto HTTP File Server (HFS) に、暗号学的に弱い疑似乱数生成器(PRNG)を使用している問題(CVE-2026-61500)があります。認証されていないリモートの攻撃者が、ログイン応答に含まれる予測可能な値からセッションクッキーの署名鍵を復元し、管理者のセッションクッキーを偽造するおそれがあります。さらに、server_code 設定機能を通じて任意のコードを実行される可能性があります。",
     "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
+    "generatedAt": "2026-12-01T02:19:17.149Z"
   },
-  "853745872a1b36fb": {
-    "hash": "6dcc9e3bd1ad63bf",
+  "f18078baddeac6d3": {
+    "hash": "67a2790b50602df3",
     "attempts": 1,
-    "text": "Kestra OSS に OS コマンドインジェクションの脆弱性があります(CVE-2026-49869)。認証されていないリモートの攻撃者が、認証情報なしで任意のワークフローを作成して実行できるおそれがあります。影響を受ける製品は Kestra の Kestra OSS です。",
+    "text": "OSGeo GeoServer に XML インジェクションの脆弱性 (CVE-2026-120705) があります。WFS 2.0 の GetFeatureById ストアドクエリの ID パラメータに細工した値を送ることで、認証されていないリモートの攻撃者が、GeoServer プロセスがアクセスできるローカルのテキストファイルをサーバーに読み取らせたり、攻撃者が指定した HTTP または HTTPS の URL を取得させたりできるおそれがあります。また、CVE-2026-129244、CVE-2026-129243、CVE-2026-129245、CVE-2026-129242 と組み合わせることで、影響を受ける GeoServer インスタンスで認証なしのリモートコード実行が可能になるおそれがあります。",
     "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
+    "generatedAt": "2026-12-01T02:19:17.149Z"
   },
-  "cd3144266bc19fa6": {
-    "hash": "051cc4a7b8d185f8",
+  "cc8c2302d6c2472a": {
+    "hash": "bb15728ad71c2624",
     "attempts": 1,
-    "text": "JFrog Artifactory に不適切な認証の脆弱性(CVE-2026-82329)があります。デフォルト設定の場合、ネットワークにアクセスできる未認証の攻撃者が管理者権限を取得できるおそれがあります。影響を受ける製品は JFrog Artifactory です。",
+    "text": "OSGeo GeoServer に不適切な認可の脆弱性(CVE-2026-129243)があります。認証されていないリモートの攻撃者が、プレフィックス付きの service パラメータを含むリクエストを送ることで、サービスレベルのロールチェックを回避し、そのチェックのみで保護されている操作を呼び出せるおそれがあります。この脆弱性は CVE-2026-129244、CVE-2026-120705、CVE-2026-129245、CVE-2026-129242 と組み合わせることで、影響を受ける GeoServer インスタンスで認証なしのリモートコード実行につながるおそれがあります。",
     "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-14T06:32:16.948Z"
+    "generatedAt": "2026-12-01T02:19:17.149Z"
   },
-  "f5760850d270ba9e": {
-    "hash": "0d6b16f133c43b41",
+  "7f5887e35483fa8f": {
+    "hash": "15b3e7adf7913a11",
     "attempts": 1,
-    "text": "Sangoma Switchvox に SQL インジェクションの脆弱性(CVE-2026-9586)があります。認証されていないリモートの攻撃者が、細工した単一のリクエストにより、バックエンドの PostgreSQL データベースに対して任意の SQL 文を実行できるおそれがあります。これによりデータベース操作やリモートコード実行が行われるおそれがあります。",
+    "text": "HPE Juniper Session Smart Conductor および Session Smart Router に、OS コマンドインジェクションの脆弱性(CVE-2026-103406)があります。リモートの攻撃者が、細工された salt minion ID を使って root 権限で任意のコマンドを実行できるおそれがあります。影響を受ける製品は、Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor と Session Smart Router です。",
     "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
+    "generatedAt": "2026-12-01T02:19:17.149Z"
   },
-  "ee295326bfe8a36c": {
-    "hash": "c565963acd626f9b",
+  "62dd71a5a898091f": {
+    "hash": "51f0c760e0d7a770",
     "attempts": 1,
-    "text": "SonicWall SMA1000 Appliances にサーバーサイドリクエストフォージェリ(SSRF)の脆弱性があります(CVE-2026-83548)。認証されていないリモートの攻撃者が、機密性の高い機能への不正なアクセスや、不正な操作を行えるおそれがあります。影響を受ける製品は SonicWall SMA1000 Appliances です。",
+    "text": "Drupal Core に、異常な状態や例外的な状態の確認が不適切であるという脆弱性(CVE-2026-136716)があります。サイトが影響を受ける特殊な状態または未完了のインストール状態にあるとき、公開されている Drupal のインストーラーを通じて、認証されていないリモートの攻撃者がサイトを乗っ取るおそれがあります。影響を受ける製品は Drupal Core です。",
     "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
+    "generatedAt": "2026-12-01T02:19:17.149Z"
   },
-  "6b4b7577fc45a1c4": {
-    "hash": "5e6d70e115c9d9dd",
+  "5d0093befd6c3573": {
+    "hash": "a5c2ed5b49e015fa",
     "attempts": 1,
-    "text": "SonicWall SMA1000 Appliances に、OSコマンドインジェクションの脆弱性(CVE-2026-83549)があります。管理者として認証されたリモートの攻撃者が、任意のOSコマンドを実行できるおそれがあります。その結果、リモートコード実行につながる可能性があります。",
+    "text": "Vates Xen Orchestra に、指定された型の入力に対する検証が不適切であるという脆弱性(CVE-2026-133469)があります。認証されていない攻撃者が、空の JSON オブジェクトを含む細工された認証トークンを送ることで認証を回避し、管理者権限で操作を実行できるおそれがあります。影響を受ける製品は Vates Xen Orchestra です。",
     "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
+    "generatedAt": "2026-12-01T02:19:17.149Z"
+  },
+  "a1fd9a3df4214d1f": {
+    "hash": "d0b122280c9f2cfc",
+    "attempts": 1,
+    "text": "Danfoss AK-SM 800A Series に、不適切な認証の脆弱性(CVE-2025-41450)があります。攻撃者がWebレポートを生成でき、内部IPアドレス、ユーザー名、店舗名などの機微な情報が露出するおそれがあります。影響を受ける製品は Danfoss AK-SM 800A Series です。",
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-01T02:19:17.149Z"
+  },
+  "45d144b26e2ed2ee": {
+    "hash": "22bad8760b08a825",
+    "attempts": 1,
+    "text": "Danfoss AK-SM 800A Series にパストラバーサルの脆弱性(CVE-2023-25914)があります。XML インターフェース経由で、攻撃者が基盤となるサーバーのシステムファイルにアクセスし、読み取ることができるおそれがあります。影響を受ける製品は Danfoss AK-SM 800A Series です。",
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-01T02:19:17.149Z"
+  },
+  "cd23e9023d0c6ca7": {
+    "hash": "4267603e538a5402",
+    "attempts": 1,
+    "text": "Danfoss AK-SM 800A Series に、不適切な入力値の検証(Improper Input Validation)の脆弱性があります(CVE-2023-25915)。リモートの攻撃者が、影響を受けるシステム上で任意のコマンドを実行できるおそれがあります。影響を受ける製品は Danfoss AK-SM 800A Series です。",
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-01T02:19:17.149Z"
+  },
+  "5fc05a42d485ecb9": {
+    "hash": "b7465f43e158f626",
+    "attempts": 1,
+    "text": "Mitel MiCollab の Audio, Web and Video Conferencing (AWV) コンポーネントに、安全に失敗しない (not failing securely) 脆弱性があります (CVE-2026-133324)。認証されていない攻撃者が認証制御を回避し、許可されていない操作を実行できるおそれがあります。影響を受ける製品は Mitel MiCollab です。",
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-01T02:19:17.149Z"
+  },
+  "d7bd52449592a9e2": {
+    "hash": "c70dcc7adb2d6c2f",
+    "attempts": 1,
+    "text": "Mitel MiCollab の Audio, Web and Video Conferencing (AWV) コンポーネントに、危険なタイプのファイルを無制限にアップロードできる脆弱性 (CVE-2026-133275) があります。ファイルタイプの検証が不十分なため、認証されていない攻撃者が任意のファイルをアップロードできるおそれがあります。影響を受ける製品は Mitel MiCollab です。",
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-01T02:19:17.149Z"
+  },
+  "7ce046d0b9b85bc4": {
+    "hash": "9a804327b6434953",
+    "attempts": 1,
+    "text": "Mitel MiCollab の Audio, Web and Video Conferencing (AWV) コンポーネントに、弱い認証に関する脆弱性 (CVE-2026-133311) があります。認証されていない攻撃者が、システムが生成した特定のランダム識別子または事前に配置されたコンテンツを使って、機密情報にアクセスできるおそれがあります。影響を受ける製品は Mitel MiCollab です。",
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-01T02:19:17.149Z"
+  },
+  "071f6379b5617003": {
+    "hash": "beb0d0d04d01d228",
+    "attempts": 1,
+    "text": "Mitel MiCollab の Audio, Web, and Video Conferencing (AWV) コンポーネントに XML インジェクションの脆弱性があります(CVE-2026-133303)。認証されていない攻撃者が、事前に仕込んだ悪意あるコンテンツを使って任意のコマンドを実行できるおそれがあります。影響を受ける製品は Mitel MiCollab です。",
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-01T02:19:17.149Z"
+  },
+  "d1a45aa03e76a3ea": {
+    "hash": "3bf678511029164c",
+    "attempts": 1,
+    "text": "Optimizely Web Experimentation のアカウントサインアップの流れに、重要な状態データの外部制御に関する脆弱性（CVE-2026-132224）があります。攻撃者が既存の顧客ユーザーになりすまし、Project JavaScript を変更できるおそれがあります。",
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-01T02:19:17.149Z"
+  },
+  "6d14706c6801ee92": {
+    "hash": "50601eabcdae7142",
+    "attempts": 1,
+    "text": "Mitel MiCollab の Audio, Web, and Video Conferencing (AWV) コンポーネントに、OS コマンドで使われる特殊要素が適切に無害化されない OS コマンドインジェクションの脆弱性 (CVE-2026-133323) があります。認証されていない攻撃者が任意のシステムコマンドを実行できるおそれがあります。影響を受ける製品は Mitel MiCollab です。",
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-01T02:19:17.149Z"
+  },
+  "dbc2d9f0c134ad0e": {
+    "hash": "e28343ddb9f2ffe1",
+    "attempts": 1,
+    "text": "Idunno AntiCsrf に、信頼できないデータのデシリアライズに関する脆弱性（CVE-2026-131914）があります。認証されていないリモートの攻撃者が、オブジェクトインジェクションを通じて任意のコードを実行できるおそれがあります。影響を受ける製品はサポート終了（EoL/EoS）となっている可能性があります。",
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-01T02:19:17.149Z"
+  },
+  "0cf86020f9dd5888": {
+    "hash": "647eedaa5dabdbd4",
+    "attempts": 1,
+    "text": "Drupal Core に、安全に失敗しない（not failing securely）問題があります。認証されていない攻撃者が、特定の条件下で install.php を使って既存サイトへの Drupal の再インストールを試みることができます。これにより、サイトを乗っ取られたり、Drupal インストーラー経由で任意のコードを実行されたりするおそれがあります（CVE-2026-132165）。",
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-01T02:19:17.149Z"
   }
 }
