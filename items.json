@@ -1,5 +1,80 @@
 [
   {
+    "id": "cd580a9466147266",
+    "source": "jvn",
+    "product": "other",
+    "title": "SHIRASAGIにおけるサーバサイドリクエストフォージェリの脆弱性",
+    "url": "https://jvn.jp/jp/JVN12986769/",
+    "publishedAt": "2026-12-03T05:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "57b64074e30d8bab",
+    "source": "nodejs",
+    "product": "nodejs",
+    "title": "Wednesday, December 9, 2026 Security Releases",
+    "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+    "publishedAt": "2026-12-02T12:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "facts"
+  },
+  {
+    "id": "9ad985cdc4722c29",
+    "source": "jvn",
+    "product": "other",
+    "title": "GROWIにおける権限チェックの欠如の脆弱性",
+    "url": "https://jvn.jp/jp/JVN78644665/",
+    "publishedAt": "2026-12-02T03:00:30.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "9d011a2feeb59c35",
+    "source": "jvn",
+    "product": "other",
+    "title": "WTW-NEKOにおけるハードコードされた認証情報の使用の脆弱性",
+    "url": "https://jvn.jp/jp/JVN02532046/",
+    "publishedAt": "2026-12-02T03:00:15.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "32a55db64b57870a",
+    "source": "jvn",
+    "product": "other",
+    "title": "EasyCTF 機能改善版における権限チェックの欠如の脆弱性",
+    "url": "https://jvn.jp/jp/JVN88590921/",
+    "publishedAt": "2026-12-02T03:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
     "id": "480e765bdf035952",
     "source": "jvn",
     "product": "other",
@@ -5931,31 +6006,6 @@
     "treatment": "ai-summary",
     "summary": {
       "text": "Microsoft Windows の Advanced Local Procedure Call に、ヒープベースのバッファオーバーフローの脆弱性(CVE-2026-85880)があります。攻撃者がローカルで権限を昇格させることができるおそれがあります。影響を受ける製品は Microsoft Windows です。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
-  },
-  {
-    "id": "3fe94915195edb77",
-    "source": "kev",
-    "product": "chrome",
-    "title": "Google Chromium V8 Type Confusion Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-04T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-85046"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "both",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Google Chromium の V8 に型混同(Type Confusion)の脆弱性があります。リモートの攻撃者が細工した HTML ページを通じて、サンドボックス内で任意のコードを実行できるおそれがあります。Chromium を利用する複数のウェブブラウザ(Google Chrome、Microsoft Edge、Opera など)が影響を受ける可能性があります。(CVE-2026-85046)",
       "origin": "ai",
       "model": "claude-sonnet-5-5",
       "generatedAt": "2026-11-07T16:05:31.182Z"
