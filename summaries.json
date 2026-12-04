@@ -801,5 +801,12 @@
     "text": "Microsoft Windows の Advanced Local Procedure Call に、ヒープベースのバッファオーバーフローの脆弱性(CVE-2026-85880)があります。攻撃者がローカルで権限を昇格させることができるおそれがあります。影響を受ける製品は Microsoft Windows です。",
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-07T16:05:31.182Z"
+  },
+  "4e729adb59685fd1": {
+    "hash": "eccb7dd18ccc4d3a",
+    "attempts": 1,
+    "text": "Acronis Backup に不適切な認可(Incorrect Authorization)の脆弱性(CVE-2026-87887)があります。この問題により、機密情報が漏えいするおそれがあります。影響を受ける製品は、cPanel & WHM 向けの Acronis Backup プラグインと、Plesk 向けの Acronis Backup 拡張機能です。",
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-04T07:59:11.447Z"
   }
 }

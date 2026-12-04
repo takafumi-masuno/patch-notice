@@ -1,5 +1,20 @@
 [
   {
+    "id": "c6c3244498ce4d0e",
+    "source": "jvn",
+    "product": "other",
+    "title": "TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU93684101/",
+    "publishedAt": "2026-12-04T02:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
     "id": "cd580a9466147266",
     "source": "jvn",
     "product": "other",
@@ -13,6 +28,31 @@
     "urgencyReasons": [],
     "audience": "it",
     "treatment": "title-link"
+  },
+  {
+    "id": "4e729adb59685fd1",
+    "source": "kev",
+    "product": "other",
+    "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-87887"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary",
+    "summary": {
+      "text": "Acronis Backup に不適切な認可(Incorrect Authorization)の脆弱性(CVE-2026-87887)があります。この問題により、機密情報が漏えいするおそれがあります。影響を受ける製品は、cPanel & WHM 向けの Acronis Backup プラグインと、Plesk 向けの Acronis Backup 拡張機能です。",
+      "origin": "ai",
+      "model": "claude-sonnet-5-5",
+      "generatedAt": "2026-12-04T07:59:11.447Z"
+    }
   },
   {
     "id": "57b64074e30d8bab",
