@@ -1,4 +1,25 @@
 {
+  "142870b0a0a1c21d": {
+    "hash": "dff0f2bab8e5d4a0",
+    "attempts": 1,
+    "text": "Microsoft Azure API Management (APIM) に不適切な認可の脆弱性(CVE-2026-139934)があります。認証されていないリモートの攻撃者が、細工したリクエストを APIM Classic のインスタンスに送信することで、シークレット管理操作を含む管理操作を不正に実行できるおそれがあります。影響を受ける製品は Microsoft Azure API Management の APIM Classic インスタンスです。",
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-04T20:55:57.798Z"
+  },
+  "8b32ce85996aa0f6": {
+    "hash": "fc6f151506ae1950",
+    "attempts": 1,
+    "text": "Ping Identity PingIDM に、重要なリソースに対する権限の割り当てが不適切である脆弱性(CVE-2026-80325)があります。認証されたユーザーがポリシーオブジェクトの検証機能を利用して、IDM サーバー上で任意のスクリプトを実行できるおそれがあります。その結果、アプリケーションに対する不正な制御を奪われる可能性があります。",
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-04T20:55:57.798Z"
+  },
+  "825036a27a2a402f": {
+    "hash": "752da317d8f542ef",
+    "attempts": 1,
+    "text": "Ping Identity PingIDM に、権限の不適切な保持(improper preservation of permissions)に関する脆弱性(CVE-2026-80326)があります。権限の低いユーザーが、managed object のコピーを通じてフィールドレベルのアクセス制御を回避できるおそれがあります。これにより、昇格した権限の取得や、アプリケーションに対する不正な制御につながる可能性があります。",
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-04T20:55:57.798Z"
+  },
   "4e729adb59685fd1": {
     "hash": "eccb7dd18ccc4d3a",
     "attempts": 1,
@@ -808,26 +829,5 @@
     "text": "Microsoft Windows の Advanced Local Procedure Call に、ヒープベースのバッファオーバーフローの脆弱性(CVE-2026-85880)があります。攻撃者がローカルで権限を昇格させることができるおそれがあります。影響を受ける製品は Microsoft Windows です。",
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "8b32ce85996aa0f6": {
-    "hash": "fc6f151506ae1950",
-    "attempts": 1,
-    "text": "Ping Identity PingIDM に、重要なリソースに対する権限の割り当てが不適切である脆弱性(CVE-2026-80325)があります。認証されたユーザーがポリシーオブジェクトの検証機能を利用して、IDM サーバー上で任意のスクリプトを実行できるおそれがあります。その結果、アプリケーションに対する不正な制御を奪われる可能性があります。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-12-04T20:55:57.798Z"
-  },
-  "825036a27a2a402f": {
-    "hash": "752da317d8f542ef",
-    "attempts": 1,
-    "text": "Ping Identity PingIDM に、権限の不適切な保持(improper preservation of permissions)に関する脆弱性(CVE-2026-80326)があります。権限の低いユーザーが、managed object のコピーを通じてフィールドレベルのアクセス制御を回避できるおそれがあります。これにより、昇格した権限の取得や、アプリケーションに対する不正な制御につながる可能性があります。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-12-04T20:55:57.798Z"
-  },
-  "142870b0a0a1c21d": {
-    "hash": "dff0f2bab8e5d4a0",
-    "attempts": 1,
-    "text": "Microsoft Azure API Management (APIM) に不適切な認可の脆弱性(CVE-2026-139934)があります。認証されていないリモートの攻撃者が、細工したリクエストを APIM Classic のインスタンスに送信することで、シークレット管理操作を含む管理操作を不正に実行できるおそれがあります。影響を受ける製品は Microsoft Azure API Management の APIM Classic インスタンスです。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-12-04T20:55:57.798Z"
   }
 }
