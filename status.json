@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T20:37:04.986Z",
+  "fetchedAt": "2026-12-07T08:23:07.787Z",
   "sources": [
     {
       "id": "kev",
@@ -7,7 +7,7 @@
       "ok": true,
       "notModified": false,
       "entries": 1814,
-      "items": 119
+      "items": 115
     },
     {
       "id": "mozilla",
@@ -21,8 +21,8 @@
       "id": "jpcert",
       "name": "JPCERT/CC",
       "ok": true,
-      "notModified": true,
-      "entries": 0,
+      "notModified": false,
+      "entries": 6,
       "items": 8
     },
     {
@@ -37,9 +37,9 @@
       "id": "jvn",
       "name": "JVN",
       "ok": true,
-      "notModified": true,
-      "entries": 0,
-      "items": 74
+      "notModified": false,
+      "entries": 20,
+      "items": 76
     },
     {
       "id": "kubernetes",

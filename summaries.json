@@ -801,33 +801,5 @@
     "text": "Cisco Secure Firewall Management Center (FMC) Software と Cisco Security Cloud Control (SCC) Firewall Management に、代替パスまたはチャネルを使用した認証バイパスの脆弱性 (CVE-2026-20079) があります。認証されていないリモートの攻撃者が認証を回避し、影響を受けるデバイス上でスクリプトファイルを実行して、基盤となるオペレーティングシステムの root 権限を取得するおそれがあります。",
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "4df57446bd3acf1b": {
-    "hash": "b1674c806d6d955e",
-    "attempts": 1,
-    "text": "Adobe Commerce と Magento Open Source に、テンプレートエンジンで使用される特殊要素の不適切な無効化の脆弱性（CVE-2026-75650）があります。攻撃者が任意のコードを実行できるおそれがあります。影響を受ける製品は Adobe Commerce と Magento Open Source です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "3cf9cfd8ae341036": {
-    "hash": "9d12a00e154e990f",
-    "attempts": 1,
-    "text": "Microsoft Windows の Update Stack にリンク追跡(Link Following)の脆弱性があり、CVE-2026-81963 として識別されています。ローカルの攻撃者が権限をSYSTEMまで昇格できるおそれがあります。影響を受ける製品は Microsoft Windows です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "9a052d4158ad09f3": {
-    "hash": "9e7c0c7ee220d9ec",
-    "attempts": 1,
-    "text": "N-able N-central に静的コードインジェクションの脆弱性(CVE-2026-86218)があります。この脆弱性により、認証前のリモートコード実行が可能になるおそれがあります。影響を受ける製品は N-able N-central です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "a2e68c72a81b09d8": {
-    "hash": "ee1f6367cc8e4710",
-    "attempts": 1,
-    "text": "Microsoft Windows の Advanced Local Procedure Call に、ヒープベースのバッファオーバーフローの脆弱性(CVE-2026-85880)があります。攻撃者がローカルで権限を昇格させることができるおそれがあります。影響を受ける製品は Microsoft Windows です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
   }
 }
