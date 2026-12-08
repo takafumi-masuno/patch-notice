@@ -773,33 +773,5 @@
     "text": "MikroTik RouterOS の btest サービスに、重要な機能に対する認証が欠如している脆弱性(CVE-2026-67277)があります。攻撃者はカーネルメモリの情報を取得したり、サービス拒否(DoS)を引き起こしたりできるおそれがあります。影響を受ける製品は MikroTik RouterOS です。",
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "0f03d43abdee44e9": {
-    "hash": "eb8e72c6b700da5f",
-    "attempts": 1,
-    "text": "Citrix NetScaler ADC および NetScaler Gateway に、代替パスまたは代替チャネルを利用した認証回避の脆弱性(CVE-2026-19490)があります。NetScaler が AAA 仮想サーバー、または Gateway(SSL VPN、ICA Proxy、CVPN、RDP Proxy)として構成されている場合、認証されていないリモートの攻撃者が認証を回避できるおそれがあります。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "f977e98587da0fbc": {
-    "hash": "da3f058dfb53f35f",
-    "attempts": 1,
-    "text": "Fortinet の FortiOS、FortiSwitchManager、FortiSASE にヒープベースのバッファオーバーフローの脆弱性(CVE-2025-25249)があります。攻撃者が細工したパケットを送ることで、許可されていないコードやコマンドを実行できるおそれがあります。影響を受ける製品は Fortinet FortiOS、FortiSwitchManager、FortiSASE です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "d6a2e68cc863fee9": {
-    "hash": "bfb7549d256b8e74",
-    "attempts": 1,
-    "text": "Google Chromium の V8 に境界外書き込み(out of bounds write)の脆弱性があります。リモートの攻撃者が細工した HTML ページを通じて、サンドボックス内で任意のコードを実行できるおそれがあります。Chromium を利用する複数のウェブブラウザーが影響を受ける可能性があり、Google Chrome、Microsoft Edge、Opera などが含まれますが、これらに限られません。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "b2985d59eb8de53c": {
-    "hash": "18ba5e0681e10c69",
-    "attempts": 1,
-    "text": "Cisco Secure Firewall Management Center (FMC) Software と Cisco Security Cloud Control (SCC) Firewall Management に、代替パスまたはチャネルを使用した認証バイパスの脆弱性 (CVE-2026-20079) があります。認証されていないリモートの攻撃者が認証を回避し、影響を受けるデバイス上でスクリプトファイルを実行して、基盤となるオペレーティングシステムの root 権限を取得するおそれがあります。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
   }
 }

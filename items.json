@@ -30,6 +30,25 @@
     "treatment": "title-link"
   },
   {
+    "id": "b078bc0a2c845011",
+    "source": "kev",
+    "product": "windows-office",
+    "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
     "id": "c6c3244498ce4d0e",
     "source": "jvn",
     "product": "other",
@@ -5904,156 +5923,5 @@
       "model": "claude-sonnet-5-5",
       "generatedAt": "2026-11-07T16:05:31.182Z"
     }
-  },
-  {
-    "id": "0f03d43abdee44e9",
-    "source": "kev",
-    "product": "citrix",
-    "title": "Citrix NetScaler Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-09T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-19490"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Citrix NetScaler ADC および NetScaler Gateway に、代替パスまたは代替チャネルを利用した認証回避の脆弱性(CVE-2026-19490)があります。NetScaler が AAA 仮想サーバー、または Gateway(SSL VPN、ICA Proxy、CVPN、RDP Proxy)として構成されている場合、認証されていないリモートの攻撃者が認証を回避できるおそれがあります。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
-  },
-  {
-    "id": "f977e98587da0fbc",
-    "source": "kev",
-    "product": "fortinet",
-    "title": "Fortinet Multiple Products Heap-based Buffer Overflow Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-09T00:00:00.000Z",
-    "cves": [
-      "CVE-2025-25249"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Fortinet の FortiOS、FortiSwitchManager、FortiSASE にヒープベースのバッファオーバーフローの脆弱性(CVE-2025-25249)があります。攻撃者が細工したパケットを送ることで、許可されていないコードやコマンドを実行できるおそれがあります。影響を受ける製品は Fortinet FortiOS、FortiSwitchManager、FortiSASE です。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
-  },
-  {
-    "id": "d6a2e68cc863fee9",
-    "source": "kev",
-    "product": "chrome",
-    "title": "Google Chromium V8 Out of Bounds Write Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-09T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-87491"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "both",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Google Chromium の V8 に境界外書き込み(out of bounds write)の脆弱性があります。リモートの攻撃者が細工した HTML ページを通じて、サンドボックス内で任意のコードを実行できるおそれがあります。Chromium を利用する複数のウェブブラウザーが影響を受ける可能性があり、Google Chrome、Microsoft Edge、Opera などが含まれますが、これらに限られません。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
-  },
-  {
-    "id": "b2985d59eb8de53c",
-    "source": "kev",
-    "product": "cisco",
-    "title": "Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-09T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-20079"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Cisco Secure Firewall Management Center (FMC) Software と Cisco Security Cloud Control (SCC) Firewall Management に、代替パスまたはチャネルを使用した認証バイパスの脆弱性 (CVE-2026-20079) があります。認証されていないリモートの攻撃者が認証を回避し、影響を受けるデバイス上でスクリプトファイルを実行して、基盤となるオペレーティングシステムの root 権限を取得するおそれがあります。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
-  },
-  {
-    "id": "2e75e8b35fdaa4e3",
-    "source": "windows-monthly",
-    "product": "windows-office",
-    "title": "Windows / Office の月例更新日（2026年9月）",
-    "url": "https://msrc.microsoft.com/update-guide/releaseNote/2026-Sep",
-    "publishedAt": "2026-09-08T18:00:00.000Z",
-    "cves": [],
-    "cveCount": 0,
-    "exploited": false,
-    "urgency": "review",
-    "urgencyReasons": [
-      "毎月の定例の更新日"
-    ],
-    "audience": "both",
-    "treatment": "facts"
-  },
-  {
-    "id": "c45ff52c6312d045",
-    "source": "ipa",
-    "product": "windows-office",
-    "title": "Microsoft 製品の脆弱性対策について(2026年9月)",
-    "url": "https://www.ipa.go.jp/security/security-alert/2026/0909-ms.html",
-    "publishedAt": "2026-09-08T15:00:00.000Z",
-    "cves": [],
-    "cveCount": 0,
-    "exploited": false,
-    "urgency": "action",
-    "urgencyReasons": [
-      "国内機関の注意喚起"
-    ],
-    "audience": "both",
-    "treatment": "title-link"
-  },
-  {
-    "id": "64b62dd8867e151c",
-    "source": "ipa",
-    "product": "adobe",
-    "title": "Adobe Acrobat および Reader の脆弱性対策について(2026年9月)",
-    "url": "https://www.ipa.go.jp/security/security-alert/2026/0909-adobereader.html",
-    "publishedAt": "2026-09-08T15:00:00.000Z",
-    "cves": [],
-    "cveCount": 0,
-    "exploited": false,
-    "urgency": "action",
-    "urgencyReasons": [
-      "国内機関の注意喚起"
-    ],
-    "audience": "it",
-    "treatment": "title-link"
   }
 ]
