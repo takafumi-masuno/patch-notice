@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T02:09:20.935Z",
+  "fetchedAt": "2026-12-08T18:37:48.134Z",
   "sources": [
     {
       "id": "kev",
@@ -21,8 +21,8 @@
       "id": "jpcert",
       "name": "JPCERT/CC",
       "ok": true,
-      "notModified": true,
-      "entries": 0,
+      "notModified": false,
+      "entries": 6,
       "items": 8
     },
     {
@@ -37,9 +37,9 @@
       "id": "jvn",
       "name": "JVN",
       "ok": true,
-      "notModified": true,
-      "entries": 0,
-      "items": 76
+      "notModified": false,
+      "entries": 20,
+      "items": 79
     },
     {
       "id": "kubernetes",
@@ -62,8 +62,8 @@
       "name": "Windows 月例更新日（日付の計算）",
       "ok": true,
       "notModified": false,
-      "entries": 2,
-      "items": 2
+      "entries": 3,
+      "items": 3
     },
     {
       "id": "slack-windows",
@@ -101,8 +101,8 @@
       "id": "wordpress",
       "name": "WordPress",
       "ok": true,
-      "notModified": true,
-      "entries": 0,
+      "notModified": false,
+      "entries": 10,
       "items": 6
     }
   ],
@@ -114,6 +114,6 @@
     "errors": 1,
     "pending": 1,
     "costUsd": 0,
-    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChoSkX2smeoQQREWf3i5V\"}"
+    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chpk8Mo65nLURK52eNozU\"}"
   }
 }
