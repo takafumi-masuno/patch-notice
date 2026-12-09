@@ -759,19 +759,5 @@
     "text": "GitLab Community Edition および Enterprise Edition に、パストラバーサルの脆弱性(CVE-2026-85706)があります。リポジトリの commits API でパスの制限が不適切であり、認証も強制されていないことが原因です。認証されていないユーザーが任意のファイルを読み取れるおそれがあります。",
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "9af12c6fad4e6f4a": {
-    "hash": "98694346f8f589ac",
-    "attempts": 1,
-    "text": "MikroTik RouterOS に、コマンド内の引数区切り文字の不適切な無効化(Improper Neutralization of Argument Delimiters in a Command)に関する脆弱性(CVE-2026-86060)があります。攻撃者が信頼された RouterOS のポリシーマスクを変更でき、権限昇格につながるおそれがあります。影響を受ける製品は MikroTik RouterOS です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "c2f751e1972d7cdd": {
-    "hash": "98a097daaf325c69",
-    "attempts": 1,
-    "text": "MikroTik RouterOS の btest サービスに、重要な機能に対する認証が欠如している脆弱性(CVE-2026-67277)があります。攻撃者はカーネルメモリの情報を取得したり、サービス拒否(DoS)を引き起こしたりできるおそれがあります。影響を受ける製品は MikroTik RouterOS です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
   }
 }

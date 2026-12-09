@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T18:37:48.134Z",
+  "fetchedAt": "2026-12-09T11:33:30.291Z",
   "sources": [
     {
       "id": "kev",
@@ -7,7 +7,7 @@
       "ok": true,
       "notModified": false,
       "entries": 1815,
-      "items": 112
+      "items": 110
     },
     {
       "id": "mozilla",
@@ -23,15 +23,15 @@
       "ok": true,
       "notModified": false,
       "entries": 6,
-      "items": 8
+      "items": 10
     },
     {
       "id": "ipa",
       "name": "IPA",
       "ok": true,
-      "notModified": true,
-      "entries": 0,
-      "items": 14
+      "notModified": false,
+      "entries": 30,
+      "items": 16
     },
     {
       "id": "jvn",
@@ -39,15 +39,15 @@
       "ok": true,
       "notModified": false,
       "entries": 20,
-      "items": 79
+      "items": 83
     },
     {
       "id": "kubernetes",
       "name": "Kubernetes",
       "ok": true,
       "notModified": false,
-      "entries": 95,
-      "items": 3
+      "entries": 97,
+      "items": 5
     },
     {
       "id": "chrome",
@@ -55,7 +55,7 @@
       "ok": true,
       "notModified": false,
       "entries": 2,
-      "items": 7
+      "items": 8
     },
     {
       "id": "windows-monthly",
@@ -87,22 +87,22 @@
       "ok": true,
       "notModified": false,
       "entries": 79,
-      "items": 4
+      "items": 5
     },
     {
       "id": "php",
       "name": "PHP",
       "ok": true,
-      "notModified": false,
-      "entries": 285,
+      "notModified": true,
+      "entries": 0,
       "items": 16
     },
     {
       "id": "wordpress",
       "name": "WordPress",
       "ok": true,
-      "notModified": false,
-      "entries": 10,
+      "notModified": true,
+      "entries": 0,
       "items": 6
     }
   ],
@@ -114,6 +114,6 @@
     "errors": 1,
     "pending": 1,
     "costUsd": 0,
-    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chpk8Mo65nLURK52eNozU\"}"
+    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chr5aeshhto2xBjU3nVb2\"}"
   }
 }
