@@ -1,5 +1,89 @@
 [
   {
+    "id": "eba96274682fcaf7",
+    "source": "jpcert",
+    "product": "other",
+    "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (公開)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+    "publishedAt": "2026-12-10T06:56:00.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "関連する CVE が KEV に掲載",
+      "国内機関の注意喚起"
+    ],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "9c36d868953196fb",
+    "source": "jpcert",
+    "product": "other",
+    "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (更新)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+    "publishedAt": "2026-12-10T06:50:00.000Z",
+    "cves": [
+      "CVE-2026-125615"
+    ],
+    "cveCount": 1,
+    "exploited": false,
+    "urgency": "action",
+    "urgencyReasons": [
+      "国内機関の注意喚起"
+    ],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "4b222ab859b6a61a",
+    "source": "jvn",
+    "product": "other",
+    "title": "キーエンス製KV STUDIOおよびKV REPLAY VIEWERにおける解放済みメモリ使用の脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU90818181/",
+    "publishedAt": "2026-12-10T04:00:15.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "b1a1d157773aacfd",
+    "source": "jvn",
+    "product": "other",
+    "title": "キーエンス製VT STUDIOにおける複数の脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU96566295/",
+    "publishedAt": "2026-12-10T04:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "4ae040dd1a45f101",
+    "source": "jvn",
+    "product": "other",
+    "title": "キーエンス製複数製品におけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU98062224/",
+    "publishedAt": "2026-12-10T03:30:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
     "id": "8876250bc9ef80e1",
     "source": "jvn",
     "product": "other",
@@ -42,6 +126,99 @@
     "urgency": "normal",
     "urgencyReasons": [],
     "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "96dc71b507ffb7aa",
+    "source": "kev",
+    "product": "other",
+    "title": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "6349266c14a5ffe7",
+    "source": "kev",
+    "product": "fortinet",
+    "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-147577"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "a14eb611712ff576",
+    "source": "kev",
+    "product": "paloalto",
+    "title": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-0342"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "aa72f4e48baecc4d",
+    "source": "kev",
+    "product": "windows-office",
+    "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "both",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "972361d8b76732d5",
+    "source": "ipa",
+    "product": "windows-office",
+    "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
+    "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
+    "publishedAt": "2026-12-09T15:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "action",
+    "urgencyReasons": [
+      "国内機関の注意喚起"
+    ],
+    "audience": "both",
     "treatment": "title-link"
   },
   {
@@ -641,23 +818,6 @@
     "treatment": "title-link"
   },
   {
-    "id": "972361d8b76732d5",
-    "source": "ipa",
-    "product": "windows-office",
-    "title": "Microsoft 製品の脆弱性対策について(2026年12月)",
-    "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
-    "publishedAt": "2026-12-08T15:00:00.000Z",
-    "cves": [],
-    "cveCount": 0,
-    "exploited": false,
-    "urgency": "action",
-    "urgencyReasons": [
-      "国内機関の注意喚起"
-    ],
-    "audience": "both",
-    "treatment": "title-link"
-  },
-  {
     "id": "5013b4da2ee5ca35",
     "source": "php",
     "product": "php",
@@ -1244,25 +1404,6 @@
     "exploited": false,
     "urgency": "normal",
     "urgencyReasons": [],
-    "audience": "it",
-    "treatment": "title-link"
-  },
-  {
-    "id": "9c36d868953196fb",
-    "source": "jpcert",
-    "product": "other",
-    "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)",
-    "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
-    "publishedAt": "2026-12-01T04:20:00.000Z",
-    "cves": [
-      "CVE-2026-125615"
-    ],
-    "cveCount": 1,
-    "exploited": false,
-    "urgency": "action",
-    "urgencyReasons": [
-      "国内機関の注意喚起"
-    ],
     "audience": "it",
     "treatment": "title-link"
   },
