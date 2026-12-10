@@ -731,33 +731,5 @@
     "text": "Cisco Secure Email Gateway (SEG) 向けの Cisco AsyncOS ソフトウェアに SQL インジェクションの脆弱性があります（CVE-2026-76461）。認証されていないリモートの攻撃者が、基盤となるオペレーティングシステム上で root 権限により任意のコマンドを実行できるおそれがあります。影響を受ける製品は Cisco Secure Email Gateway です。",
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "385c492d87e07db8": {
-    "hash": "bf25a9c1735fedeb",
-    "attempts": 1,
-    "text": "ConnectWise ScreenConnect に、不適切な権限管理と認可の欠如に関する脆弱性(CVE-2026-84869)があります。攻撃者が、アクティブなリモートセッションを通じて、認可やホストの確認なしにファイルを転送し実行できるおそれがあります。影響を受ける製品は ConnectWise ScreenConnect です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "8dcb0292838e0aee": {
-    "hash": "444ea07eea2334cc",
-    "attempts": 1,
-    "text": "JFrog Artifactoryに、不適切な認可の脆弱性(CVE-2026-42016)があります。トークンのスコープではなく、トークンの署名や発行者の検証チェックのみが行われることが原因で、権限昇格攻撃につながるおそれがあります。影響を受ける製品はJFrog Artifactoryです。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "74cc0350f76e58b5": {
-    "hash": "3d5b1423c96c53f0",
-    "attempts": 1,
-    "text": "JFrog Artifactory に不適切な認証の脆弱性(CVE-2026-42018)があり、匿名アクセスが無効に設定されている場合でも、内部の匿名ユーザー用トークンが未認証の呼び出し元に返されるおそれがあります。これにより、攻撃者が機密性の高いリソースにアクセスできる可能性があります。影響を受ける製品は JFrog Artifactory です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "786198bfe8236903": {
-    "hash": "90883d7c14681612",
-    "attempts": 1,
-    "text": "GitLab Community Edition および Enterprise Edition に、パストラバーサルの脆弱性(CVE-2026-85706)があります。リポジトリの commits API でパスの制限が不適切であり、認証も強制されていないことが原因です。認証されていないユーザーが任意のファイルを読み取れるおそれがあります。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
   }
 }

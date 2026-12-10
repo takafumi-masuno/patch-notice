@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-09T11:33:30.291Z",
+  "fetchedAt": "2026-12-10T03:12:21.401Z",
   "sources": [
     {
       "id": "kev",
       "name": "CISA KEV",
       "ok": true,
       "notModified": false,
-      "entries": 1815,
-      "items": 110
+      "entries": 1821,
+      "items": 112
     },
     {
       "id": "mozilla",
@@ -29,8 +29,8 @@
       "id": "ipa",
       "name": "IPA",
       "ok": true,
-      "notModified": false,
-      "entries": 30,
+      "notModified": true,
+      "entries": 0,
       "items": 16
     },
     {
@@ -39,7 +39,7 @@
       "ok": true,
       "notModified": false,
       "entries": 20,
-      "items": 83
+      "items": 85
     },
     {
       "id": "kubernetes",
@@ -93,9 +93,9 @@
       "id": "php",
       "name": "PHP",
       "ok": true,
-      "notModified": true,
-      "entries": 0,
-      "items": 16
+      "notModified": false,
+      "entries": 286,
+      "items": 17
     },
     {
       "id": "wordpress",
@@ -107,13 +107,13 @@
     }
   ],
   "ai": {
-    "requested": 1,
+    "requested": 3,
     "summarized": 0,
     "rejected": 0,
     "refused": 0,
-    "errors": 1,
-    "pending": 1,
+    "errors": 3,
+    "pending": 7,
     "costUsd": 0,
-    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chr5aeshhto2xBjU3nVb2\"}"
+    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChsKB5GcNnw7uEQ2nvurv\"}"
   }
 }
