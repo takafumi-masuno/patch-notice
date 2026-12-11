@@ -3,9 +3,9 @@
     "id": "eba96274682fcaf7",
     "source": "jpcert",
     "product": "other",
-    "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (公開)",
+    "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)",
     "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
-    "publishedAt": "2026-12-10T06:56:00.000Z",
+    "publishedAt": "2026-12-11T04:30:00.000Z",
     "cves": [
       "CVE-2026-142748"
     ],
@@ -17,6 +17,83 @@
       "国内機関の注意喚起"
     ],
     "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "fa0692cc2f6d9280",
+    "source": "jvn",
+    "product": "other",
+    "title": "東芝テック製複合機における安全ではない初期設定の問題",
+    "url": "https://jvn.jp/vu/JVNVU95465400/",
+    "publishedAt": "2026-12-11T04:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "5126f5e3114e9939",
+    "source": "jvn",
+    "product": "other",
+    "title": "GROWIにおける権限チェックの欠如の脆弱性",
+    "url": "https://jvn.jp/jp/JVN08613919/",
+    "publishedAt": "2026-12-11T03:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "99a003aaf2ad9fd1",
+    "source": "jvn",
+    "product": "other",
+    "title": "Siemens製品に対するアップデート（2026年12月）",
+    "url": "https://jvn.jp/vu/JVNVU94213869/",
+    "publishedAt": "2026-12-11T00:15:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "7af3aca23d160c31",
+    "source": "jvn",
+    "product": "other",
+    "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月10日）",
+    "url": "https://jvn.jp/vu/JVNVU95366678/",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "972361d8b76732d5",
+    "source": "ipa",
+    "product": "windows-office",
+    "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
+    "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
+    "publishedAt": "2026-12-10T15:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "action",
+    "urgencyReasons": [
+      "国内機関の注意喚起"
+    ],
+    "audience": "both",
     "treatment": "title-link"
   },
   {
@@ -205,23 +282,6 @@
     "treatment": "ai-summary"
   },
   {
-    "id": "972361d8b76732d5",
-    "source": "ipa",
-    "product": "windows-office",
-    "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
-    "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
-    "publishedAt": "2026-12-09T15:00:00.000Z",
-    "cves": [],
-    "cveCount": 0,
-    "exploited": false,
-    "urgency": "action",
-    "urgencyReasons": [
-      "国内機関の注意喚起"
-    ],
-    "audience": "both",
-    "treatment": "title-link"
-  },
-  {
     "id": "f8f275e5b59e360c",
     "source": "jvn",
     "product": "other",
@@ -277,21 +337,6 @@
     "title": "Apache OpenOfficeのインストーラにおけるDLL読み込みに関する脆弱性",
     "url": "https://jvn.jp/jp/JVN72414978/",
     "publishedAt": "2026-12-09T03:00:00.000Z",
-    "cves": [],
-    "cveCount": 0,
-    "exploited": false,
-    "urgency": "normal",
-    "urgencyReasons": [],
-    "audience": "it",
-    "treatment": "title-link"
-  },
-  {
-    "id": "99a003aaf2ad9fd1",
-    "source": "jvn",
-    "product": "other",
-    "title": "Siemens製品に対するアップデート（2026年12月）",
-    "url": "https://jvn.jp/vu/JVNVU94213869/",
-    "publishedAt": "2026-12-09T00:15:00.000Z",
     "cves": [],
     "cveCount": 0,
     "exploited": false,
