@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-11T15:15:07.160Z",
+  "fetchedAt": "2026-12-12T09:41:02.926Z",
   "sources": [
     {
       "id": "kev",
       "name": "CISA KEV",
       "ok": true,
       "notModified": false,
-      "entries": 1825,
-      "items": 116
+      "entries": 1826,
+      "items": 117
     },
     {
       "id": "mozilla",
@@ -21,24 +21,24 @@
       "id": "jpcert",
       "name": "JPCERT/CC",
       "ok": true,
-      "notModified": false,
-      "entries": 6,
+      "notModified": true,
+      "entries": 0,
       "items": 11
     },
     {
       "id": "ipa",
       "name": "IPA",
       "ok": true,
-      "notModified": false,
-      "entries": 30,
+      "notModified": true,
+      "entries": 0,
       "items": 16
     },
     {
       "id": "jvn",
       "name": "JVN",
       "ok": true,
-      "notModified": false,
-      "entries": 20,
+      "notModified": true,
+      "entries": 0,
       "items": 91
     },
     {
@@ -54,7 +54,7 @@
       "name": "Chrome Releases",
       "ok": true,
       "notModified": false,
-      "entries": 2,
+      "entries": 1,
       "items": 8
     },
     {
@@ -93,8 +93,8 @@
       "id": "php",
       "name": "PHP",
       "ok": true,
-      "notModified": true,
-      "entries": 0,
+      "notModified": false,
+      "entries": 286,
       "items": 17
     },
     {
@@ -112,8 +112,8 @@
     "rejected": 0,
     "refused": 0,
     "errors": 3,
-    "pending": 11,
+    "pending": 12,
     "costUsd": 0,
-    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvA6eZuzEaHrFYRCoZa5\"}"
+    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwcS2XZsBoh5mEk1cY6L\"}"
   }
 }

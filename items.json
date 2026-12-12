@@ -65,6 +65,25 @@
     "treatment": "title-link"
   },
   {
+    "id": "582fcb3a887875cb",
+    "source": "kev",
+    "product": "other",
+    "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
     "id": "7af3aca23d160c31",
     "source": "jvn",
     "product": "other",
