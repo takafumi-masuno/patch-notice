@@ -6641,30 +6641,5 @@
     "urgencyReasons": [],
     "audience": "it",
     "treatment": "title-link"
-  },
-  {
-    "id": "bd154d96a2a2a283",
-    "source": "kev",
-    "product": "cisco",
-    "title": "Cisco Secure Email Gateway SQL Injection Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-14T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-76461"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Cisco Secure Email Gateway (SEG) 向けの Cisco AsyncOS ソフトウェアに SQL インジェクションの脆弱性があります（CVE-2026-76461）。認証されていないリモートの攻撃者が、基盤となるオペレーティングシステム上で root 権限により任意のコマンドを実行できるおそれがあります。影響を受ける製品は Cisco Secure Email Gateway です。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
   }
 ]

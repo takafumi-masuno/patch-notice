@@ -724,12 +724,5 @@
     "text": "Acronis Backup の cPanel & WHM 向けプラグインおよび Plesk 向け拡張機能に、デフォルトの権限設定が不適切であるという脆弱性(CVE-2026-87886)があります。この問題により、権限昇格が可能になるおそれがあります。影響を受ける製品は、Acronis Backup の cPanel & WHM 用プラグインと Plesk 用拡張機能です。",
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "bd154d96a2a2a283": {
-    "hash": "5daba4bca8899362",
-    "attempts": 1,
-    "text": "Cisco Secure Email Gateway (SEG) 向けの Cisco AsyncOS ソフトウェアに SQL インジェクションの脆弱性があります（CVE-2026-76461）。認証されていないリモートの攻撃者が、基盤となるオペレーティングシステム上で root 権限により任意のコマンドを実行できるおそれがあります。影響を受ける製品は Cisco Secure Email Gateway です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
   }
 }
