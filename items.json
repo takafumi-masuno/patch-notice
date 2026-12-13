@@ -6607,39 +6607,5 @@
       "model": "claude-sonnet-5-5",
       "generatedAt": "2026-11-07T16:05:31.182Z"
     }
-  },
-  {
-    "id": "cdf2c44a2071d5cc",
-    "source": "kubernetes",
-    "product": "kubernetes",
-    "title": "CVE-2026-76654",
-    "url": "https://github.com/kubernetes/kubernetes/issues/142098",
-    "publishedAt": "2026-09-14T16:42:26.000Z",
-    "cves": [
-      "CVE-2026-76654"
-    ],
-    "cveCount": 1,
-    "exploited": false,
-    "urgency": "normal",
-    "urgencyReasons": [],
-    "audience": "it",
-    "treatment": "title-link"
-  },
-  {
-    "id": "adfb46aa477a4928",
-    "source": "kubernetes",
-    "product": "kubernetes",
-    "title": "CVE-2026-2270",
-    "url": "https://github.com/kubernetes/kubernetes/issues/142097",
-    "publishedAt": "2026-09-14T16:42:20.000Z",
-    "cves": [
-      "CVE-2026-2270"
-    ],
-    "cveCount": 1,
-    "exploited": false,
-    "urgency": "normal",
-    "urgencyReasons": [],
-    "audience": "it",
-    "treatment": "title-link"
   }
 ]
