@@ -1,5 +1,35 @@
 [
   {
+    "id": "ea5c4ec439250eaf",
+    "source": "jvn",
+    "product": "other",
+    "title": "サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性",
+    "url": "https://jvn.jp/jp/JVN73724633/",
+    "publishedAt": "2026-12-14T03:00:15.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "1cec0a56c8443df3",
+    "source": "jvn",
+    "product": "other",
+    "title": "決済ナビEC-CUBE決済モジュールにおける複数の脆弱性",
+    "url": "https://jvn.jp/jp/JVN40700717/",
+    "publishedAt": "2026-12-14T03:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
     "id": "eba96274682fcaf7",
     "source": "jpcert",
     "product": "other",
