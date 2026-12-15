@@ -1,5 +1,25 @@
 [
   {
+    "id": "eba96274682fcaf7",
+    "source": "jpcert",
+    "product": "other",
+    "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+    "publishedAt": "2026-12-15T04:43:00.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "関連する CVE が KEV に掲載",
+      "国内機関の注意喚起"
+    ],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
     "id": "ea5c4ec439250eaf",
     "source": "jvn",
     "product": "other",
@@ -26,26 +46,6 @@
     "exploited": false,
     "urgency": "normal",
     "urgencyReasons": [],
-    "audience": "it",
-    "treatment": "title-link"
-  },
-  {
-    "id": "eba96274682fcaf7",
-    "source": "jpcert",
-    "product": "other",
-    "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)",
-    "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
-    "publishedAt": "2026-12-11T04:30:00.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "関連する CVE が KEV に掲載",
-      "国内機関の注意喚起"
-    ],
     "audience": "it",
     "treatment": "title-link"
   },
@@ -6562,80 +6562,5 @@
     "urgencyReasons": [],
     "audience": "it",
     "treatment": "facts"
-  },
-  {
-    "id": "74706ad83ba2c9c4",
-    "source": "kev",
-    "product": "other",
-    "title": "Google Pixel Improper Authorization Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-16T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-58704"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Google Pixel のセルラーモデムに、不適切な認可の脆弱性(CVE-2026-58704)があります。ロジックの誤りにより、攻撃者が権限チェックを回避し、権限を昇格できるおそれがあります。影響を受ける製品は Google Pixel デバイスです。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
-  },
-  {
-    "id": "a7f7899e9c2062c3",
-    "source": "kev",
-    "product": "cisco",
-    "title": "Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-16T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-76460"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Cisco Identity Services Engine (ISE) と Cisco ISE Passive Identity Connector (ISE-PIC) に、特権 API の不適切な使用に関する脆弱性 (CVE-2026-76460) があります。認証されていないリモートの攻撃者が、Web ベースの管理インターフェースを回避して、影響を受けるデバイスへ不正にアクセスするおそれがあります。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
-  },
-  {
-    "id": "ba827ce882014ab8",
-    "source": "kev",
-    "product": "other",
-    "title": "Acronis Backup Incorrect Default Permissions Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-16T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-87886"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Acronis Backup の cPanel & WHM 向けプラグインおよび Plesk 向け拡張機能に、デフォルトの権限設定が不適切であるという脆弱性(CVE-2026-87886)があります。この問題により、権限昇格が可能になるおそれがあります。影響を受ける製品は、Acronis Backup の cPanel & WHM 用プラグインと Plesk 用拡張機能です。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
   }
 ]

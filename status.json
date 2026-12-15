@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T14:18:05.102Z",
+  "fetchedAt": "2026-12-15T14:00:11.672Z",
   "sources": [
     {
       "id": "kev",
@@ -7,7 +7,7 @@
       "ok": true,
       "notModified": false,
       "entries": 1826,
-      "items": 116
+      "items": 113
     },
     {
       "id": "mozilla",
@@ -37,8 +37,8 @@
       "id": "jvn",
       "name": "JVN",
       "ok": true,
-      "notModified": false,
-      "entries": 20,
+      "notModified": true,
+      "entries": 0,
       "items": 93
     },
     {
@@ -114,6 +114,6 @@
     "errors": 3,
     "pending": 12,
     "costUsd": 0,
-    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1mB8QBGneU1MxpNARfP\"}"
+    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3dcwUAWHHhzHn4LmEjp\"}"
   }
 }

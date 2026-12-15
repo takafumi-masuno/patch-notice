@@ -703,26 +703,5 @@
     "text": "Linux KernelのTLS受信処理において、特殊な状態や例外的な状態の確認が不適切であるという問題(CVE-2025-39682)があります。rx_listから取り出されたゼロ長のレコードがrecvmsg()によるレコードタイプの処理を回避し、後続のTLSレコードが誤ったゼロコピーおよびキューイングの前提で処理されるおそれがあります。影響を受ける製品はLinux Kernelで、サポート終了(EoL/EoS)となっている製品が含まれる可能性があります。",
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "74706ad83ba2c9c4": {
-    "hash": "8b31f1f03046bd9e",
-    "attempts": 1,
-    "text": "Google Pixel のセルラーモデムに、不適切な認可の脆弱性(CVE-2026-58704)があります。ロジックの誤りにより、攻撃者が権限チェックを回避し、権限を昇格できるおそれがあります。影響を受ける製品は Google Pixel デバイスです。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "a7f7899e9c2062c3": {
-    "hash": "43f7f0a876b80855",
-    "attempts": 1,
-    "text": "Cisco Identity Services Engine (ISE) と Cisco ISE Passive Identity Connector (ISE-PIC) に、特権 API の不適切な使用に関する脆弱性 (CVE-2026-76460) があります。認証されていないリモートの攻撃者が、Web ベースの管理インターフェースを回避して、影響を受けるデバイスへ不正にアクセスするおそれがあります。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "ba827ce882014ab8": {
-    "hash": "58f9cacd6f64d5d6",
-    "attempts": 1,
-    "text": "Acronis Backup の cPanel & WHM 向けプラグインおよび Plesk 向け拡張機能に、デフォルトの権限設定が不適切であるという脆弱性(CVE-2026-87886)があります。この問題により、権限昇格が可能になるおそれがあります。影響を受ける製品は、Acronis Backup の cPanel & WHM 用プラグインと Plesk 用拡張機能です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
   }
 }
