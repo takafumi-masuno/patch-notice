@@ -1,38 +1,40 @@
 {
   "http": {
     "https://www.jpcert.or.jp/rss/jpcert.rdf": {
-      "etag": "\"2ce8-662a4d15dadc0\"",
-      "lastModified": "Tue, 15 Dec 2026 04:44:47 GMT"
+      "etag": "\"4ffb-662b8f9b299c0\"",
+      "lastModified": "Wed, 16 Dec 2026 04:47:43 GMT"
     },
     "https://blog.mozilla.org/security/feed/": {
       "etag": "W/\"69d421e4d5682a20eb147580ef4c46a7\"",
       "lastModified": "Tue, 10 Nov 2026 18:36:02 GMT"
     },
     "https://jvn.jp/rss/jvn.rdf": {
-      "etag": "\"30d4187257805539d9305217ccc783570899b1ea\"",
-      "lastModified": "Mon, 14 Dec 2026 03:00:07 GMT"
+      "etag": "\"3025ca5ec4f44cce57a266686fe84d068bf306d4\"",
+      "lastModified": "Wed, 16 Dec 2026 07:00:04 GMT"
     },
     "https://www.ipa.go.jp/security/alert-rss.rdf": {
       "lastModified": "Fri, 11 Dec 2026 04:34:51 GMT"
     },
     "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/feed.xml": {
-      "etag": "W/\"471e1c545e7f7fed05e6566b80c93aaf-ssl\""
+      "etag": "W/\"a74a2a6bd9d3a6ae5ad5f8d009c25d71-ssl\""
     },
     "https://slack.com/release-notes/mac/rss": {},
     "https://www.php.net/feed.atom": {
-      "etag": "W/\"17428a-662a7d43bf6d1\"",
-      "lastModified": "Tue, 15 Dec 2026 08:20:20 GMT"
+      "etag": "W/\"17428a-6628bbfb67a7d\"",
+      "lastModified": "Sun, 13 Dec 2026 22:50:16 GMT"
     },
     "https://nodejs.org/en/feed/vulnerability.xml": {},
     "https://slack.com/release-notes/windows/rss": {},
     "https://wordpress.org/news/category/security/feed/": {
-      "lastModified": "Tue, 08 Dec 2026 17:39:38 GMT"
+      "lastModified": "Tue, 15 Dec 2026 16:56:21 GMT"
     },
     "https://chromereleases.googleblog.com/feeds/posts/default": {
-      "lastModified": "Tue, 15 Dec 2026 12:54:49 GMT"
+      "lastModified": "Tue, 15 Dec 2026 23:20:24 GMT"
     }
   },
   "kevCves": [
+    "CVE-2026-142119",
+    "CVE-2026-123903",
     "CVE-2026-140097",
     "CVE-2026-136858",
     "CVE-2026-147577",

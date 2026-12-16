@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-15T14:00:11.672Z",
+  "fetchedAt": "2026-12-16T08:38:53.485Z",
   "sources": [
     {
       "id": "kev",
       "name": "CISA KEV",
       "ok": true,
       "notModified": false,
-      "entries": 1826,
-      "items": 113
+      "entries": 1828,
+      "items": 115
     },
     {
       "id": "mozilla",
@@ -37,9 +37,9 @@
       "id": "jvn",
       "name": "JVN",
       "ok": true,
-      "notModified": true,
-      "entries": 0,
-      "items": 93
+      "notModified": false,
+      "entries": 20,
+      "items": 101
     },
     {
       "id": "kubernetes",
@@ -54,8 +54,8 @@
       "name": "Chrome Releases",
       "ok": true,
       "notModified": false,
-      "entries": 1,
-      "items": 8
+      "entries": 2,
+      "items": 9
     },
     {
       "id": "windows-monthly",
@@ -101,8 +101,8 @@
       "id": "wordpress",
       "name": "WordPress",
       "ok": true,
-      "notModified": true,
-      "entries": 0,
+      "notModified": false,
+      "entries": 10,
       "items": 6
     }
   ],
@@ -112,8 +112,8 @@
     "rejected": 0,
     "refused": 0,
     "errors": 3,
-    "pending": 12,
+    "pending": 14,
     "costUsd": 0,
-    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3dcwUAWHHhzHn4LmEjp\"}"
+    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci56vms6zaSVMRGBEcjhk\"}"
   }
 }
