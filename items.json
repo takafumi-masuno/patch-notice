@@ -135,6 +135,405 @@
     "treatment": "title-link"
   },
   {
+    "id": "5bbe3ffc236707e2",
+    "source": "kev",
+    "product": "apple",
+    "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2022-32793"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "both",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "dbfb371cf8657e4c",
+    "source": "kev",
+    "product": "apple",
+    "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2022-26771"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "both",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "5ff2b3727f6f20b1",
+    "source": "kev",
+    "product": "chrome",
+    "title": "Google Chromium Out-of-Bounds Write Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2024-3157"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "both",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "021c14cf30c39c51",
+    "source": "kev",
+    "product": "other",
+    "title": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-120017"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "df380f1f8bc9b8d2",
+    "source": "kev",
+    "product": "other",
+    "title": "Vercel Next.js Improper Authorization Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2025-29927"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "1d8c923e3b17f1e9",
+    "source": "kev",
+    "product": "other",
+    "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-86934"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "e1cd020f6321c61c",
+    "source": "kev",
+    "product": "other",
+    "title": "Veeam Service Provider Console Path Traversal Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-58072"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "c9e3f61a237c960b",
+    "source": "kev",
+    "product": "other",
+    "title": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-58073"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "310945e4a5372764",
+    "source": "kev",
+    "product": "other",
+    "title": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-41225"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "c490ab44492c39c2",
+    "source": "kev",
+    "product": "adobe",
+    "title": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2025-54249"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "5cabba4adf82d379",
+    "source": "kev",
+    "product": "other",
+    "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2025-4576"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "77e6dbb4ea639f40",
+    "source": "kev",
+    "product": "other",
+    "title": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2025-4123"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "7e34fd82f78a1f97",
+    "source": "kev",
+    "product": "other",
+    "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2025-4388"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "4799129997a12286",
+    "source": "kev",
+    "product": "other",
+    "title": "ADOdb SQL Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2025-46337"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "6a089ed5e6ee6c72",
+    "source": "kev",
+    "product": "other",
+    "title": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2024-38474"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "4ea573497d3ebc68",
+    "source": "kev",
+    "product": "other",
+    "title": "Liferay Portal and DXP Open Redirect Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2024-25608"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "f4bcb613a4b1c099",
+    "source": "kev",
+    "product": "other",
+    "title": "Argo Project Argo CD Improper Authentication Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2024-37152"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "8a4b9dcd048ae503",
+    "source": "kev",
+    "product": "other",
+    "title": "Apache Tomcat Improper Input Validation Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2023-45648"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "0134a742bbe43741",
+    "source": "kev",
+    "product": "other",
+    "title": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2022-0342"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "d342f21ef06d763a",
+    "source": "kev",
+    "product": "fortinet",
+    "title": "Fortinet FortiWeb Path Traversal Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "353ef30034884399",
+    "source": "kev",
+    "product": "cisco",
+    "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-131524"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
     "id": "a370179337b4107b",
     "source": "chrome",
     "product": "chrome",
@@ -6958,20 +7357,5 @@
       "model": "claude-sonnet-5-5",
       "generatedAt": "2026-11-07T16:05:31.182Z"
     }
-  },
-  {
-    "id": "099d9926d100586c",
-    "source": "wordpress",
-    "product": "wordpress",
-    "title": "WordPress 7.1.1 Maintenance and Security Release",
-    "url": "https://wordpress.org/news/2026/09/wordpress-7-1-1-maintenance-and-security-release/",
-    "publishedAt": "2026-09-17T19:53:09.000Z",
-    "cves": [],
-    "cveCount": 0,
-    "exploited": false,
-    "urgency": "normal",
-    "urgencyReasons": [],
-    "audience": "it",
-    "treatment": "facts"
   }
 ]

@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-16T08:38:53.485Z",
+  "fetchedAt": "2026-12-16T21:08:41.446Z",
   "sources": [
     {
       "id": "kev",
       "name": "CISA KEV",
       "ok": true,
       "notModified": false,
-      "entries": 1828,
-      "items": 115
+      "entries": 1849,
+      "items": 136
     },
     {
       "id": "mozilla",
@@ -37,8 +37,8 @@
       "id": "jvn",
       "name": "JVN",
       "ok": true,
-      "notModified": false,
-      "entries": 20,
+      "notModified": true,
+      "entries": 0,
       "items": 101
     },
     {
@@ -103,7 +103,7 @@
       "ok": true,
       "notModified": false,
       "entries": 10,
-      "items": 6
+      "items": 5
     }
   ],
   "ai": {
@@ -112,8 +112,8 @@
     "rejected": 0,
     "refused": 0,
     "errors": 3,
-    "pending": 14,
+    "pending": 35,
     "costUsd": 0,
-    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci56vms6zaSVMRGBEcjhk\"}"
+    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci66733ahz7JRsc1ecRc1\"}"
   }
 }
