@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-17T13:15:21.992Z",
+  "fetchedAt": "2026-12-17T22:09:47.935Z",
   "sources": [
     {
       "id": "kev",
       "name": "CISA KEV",
       "ok": true,
       "notModified": false,
-      "entries": 1850,
-      "items": 134
+      "entries": 1853,
+      "items": 137
     },
     {
       "id": "mozilla",
@@ -21,16 +21,16 @@
       "id": "jpcert",
       "name": "JPCERT/CC",
       "ok": true,
-      "notModified": false,
-      "entries": 6,
+      "notModified": true,
+      "entries": 0,
       "items": 12
     },
     {
       "id": "ipa",
       "name": "IPA",
       "ok": true,
-      "notModified": false,
-      "entries": 30,
+      "notModified": true,
+      "entries": 0,
       "items": 17
     },
     {
@@ -86,23 +86,23 @@
       "name": "Node.js",
       "ok": true,
       "notModified": false,
-      "entries": 79,
-      "items": 5
+      "entries": 80,
+      "items": 6
     },
     {
       "id": "php",
       "name": "PHP",
       "ok": true,
       "notModified": false,
-      "entries": 287,
-      "items": 18
+      "entries": 288,
+      "items": 19
     },
     {
       "id": "wordpress",
       "name": "WordPress",
       "ok": true,
-      "notModified": true,
-      "entries": 0,
+      "notModified": false,
+      "entries": 10,
       "items": 5
     }
   ],
@@ -112,8 +112,8 @@
     "rejected": 0,
     "refused": 0,
     "errors": 3,
-    "pending": 36,
+    "pending": 39,
     "costUsd": 0,
-    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7MpWcBSFrtiQ1BrAA6j\"}"
+    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci84aEo3RHVLKKECGKxik\"}"
   }
 }

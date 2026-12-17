@@ -1,5 +1,20 @@
 [
   {
+    "id": "c61e3e9523b9a2f4",
+    "source": "php",
+    "product": "php",
+    "title": "PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1 Released!",
+    "url": "https://www.php.net/index.php#2026-12-17-1",
+    "publishedAt": "2026-12-17T14:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "facts"
+  },
+  {
     "id": "651d4598024af9c6",
     "source": "jpcert",
     "product": "cisco",
@@ -80,6 +95,63 @@
     "treatment": "title-link"
   },
   {
+    "id": "45dc052bfaa468ef",
+    "source": "kev",
+    "product": "other",
+    "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-151754"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "eb6ff6cf13f649a4",
+    "source": "kev",
+    "product": "other",
+    "title": "Drupal Core Missing Authorization Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-154269"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "e2cfec5aa8df3ac0",
+    "source": "kev",
+    "product": "other",
+    "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-133146"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
     "id": "99a003aaf2ad9fd1",
     "source": "jvn",
     "product": "other",
@@ -93,6 +165,21 @@
     "urgencyReasons": [],
     "audience": "it",
     "treatment": "title-link"
+  },
+  {
+    "id": "f41d8e25f3a9715e",
+    "source": "nodejs",
+    "product": "nodejs",
+    "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+    "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "facts"
   },
   {
     "id": "c525868cc07a3752",
