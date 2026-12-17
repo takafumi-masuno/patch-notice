@@ -1,5 +1,115 @@
 [
   {
+    "id": "a223898795628cec",
+    "source": "jvn",
+    "product": "other",
+    "title": "三菱電機製GX Works3における認証回避の脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU91053774/",
+    "publishedAt": "2026-12-17T03:30:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "7e12f831adfe01c6",
+    "source": "jvn",
+    "product": "other",
+    "title": "ヤマハ製無線LANアクセスポイントにおける複数の脆弱性",
+    "url": "https://jvn.jp/jp/JVN33903110/",
+    "publishedAt": "2026-12-17T03:00:15.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "4d49bbc79bc23c41",
+    "source": "jvn",
+    "product": "other",
+    "title": "GroupSessionにおける複数の脆弱性",
+    "url": "https://jvn.jp/jp/JVN10589590/",
+    "publishedAt": "2026-12-17T03:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "3ed4f27deed662e7",
+    "source": "jvn",
+    "product": "other",
+    "title": "CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU97767394/",
+    "publishedAt": "2026-12-17T00:30:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "99a003aaf2ad9fd1",
+    "source": "jvn",
+    "product": "other",
+    "title": "Siemens製品に対するアップデート（2026年12月）",
+    "url": "https://jvn.jp/vu/JVNVU94213869/",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "c525868cc07a3752",
+    "source": "kubernetes",
+    "product": "kubernetes",
+    "title": "CVE-2026-153332",
+    "url": "https://github.com/kubernetes/kubernetes/issues/145015",
+    "publishedAt": "2026-12-16T21:38:38.000Z",
+    "cves": [
+      "CVE-2026-153332"
+    ],
+    "cveCount": 1,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "b766dfff7d81a38b",
+    "source": "php",
+    "product": "php",
+    "title": "Upcoming Critical PHP Security Release",
+    "url": "https://www.php.net/index.php#2026-12-16-1",
+    "publishedAt": "2026-12-16T18:30:14.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "review",
+    "urgencyReasons": [
+      "メーカーの評価が critical"
+    ],
+    "audience": "it",
+    "treatment": "facts",
+    "vendorSeverity": "critical"
+  },
+  {
     "id": "b5d7d79f0407d73d",
     "source": "jvn",
     "product": "other",
@@ -111,21 +221,6 @@
     "title": "MediaTek WiFi APドライバにおけるヒープベースのバッファオーバーフローの脆弱性",
     "url": "https://jvn.jp/vu/JVNVU90965513/",
     "publishedAt": "2026-12-16T02:00:00.000Z",
-    "cves": [],
-    "cveCount": 0,
-    "exploited": false,
-    "urgency": "normal",
-    "urgencyReasons": [],
-    "audience": "it",
-    "treatment": "title-link"
-  },
-  {
-    "id": "99a003aaf2ad9fd1",
-    "source": "jvn",
-    "product": "other",
-    "title": "Siemens製品に対するアップデート（2026年12月）",
-    "url": "https://jvn.jp/vu/JVNVU94213869/",
-    "publishedAt": "2026-12-16T00:45:00.000Z",
     "cves": [],
     "cveCount": 0,
     "exploited": false,
@@ -531,6 +626,25 @@
       "KEV に掲載"
     ],
     "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "b21b1ca039d390ab",
+    "source": "kev",
+    "product": "windows-office",
+    "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-145705"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "both",
     "treatment": "ai-summary"
   },
   {
@@ -7278,81 +7392,6 @@
     "treatment": "ai-summary",
     "summary": {
       "text": "Zyxel GS1900シリーズスイッチのCGIプログラムに、スタックベースのバッファオーバーフローの脆弱性(CVE-2026-7273)があります。LAN上の認証されていない攻撃者が、細工したHTTPリクエストを送信することで、OSコマンドを実行できる可能性があります。影響を受ける製品はZyxel GS1900シリーズスイッチです。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
-  },
-  {
-    "id": "fcc424fdf9073a6b",
-    "source": "kev",
-    "product": "other",
-    "title": "Linux Kernel Race Condition Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-18T00:00:00.000Z",
-    "cves": [
-      "CVE-2025-39964"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Linux Kernel にレース条件の脆弱性(CVE-2025-39964)があります。同一の AF_ALG ソケットに対して同時に書き込みが行われると、データが予期しない形で入り交じり、ソケットの内部状態に不整合が生じるおそれがあります。影響を受ける製品は Linux Kernel です。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
-  },
-  {
-    "id": "28f5c6e7791735b6",
-    "source": "kev",
-    "product": "other",
-    "title": "Linux Kernel Out-of-Bounds Write Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-18T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-53266"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Linux Kernel の ebtables SNAT ターゲットに境界外書き込み(out-of-bounds write)の脆弱性があります(CVE-2026-53266)。ARP の送信元ハードウェアアドレスを書き換える処理が、splice で取り込まれたファイルページを背後に持つ非線形 socket buffer のフラグメントへ直接書き込んでしまいます。影響を受ける製品は Linux Kernel で、対象製品はサポート終了(EoL/EoS)となっている可能性があります。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
-  },
-  {
-    "id": "ecd75cd241a07dc8",
-    "source": "kev",
-    "product": "other",
-    "title": "Linux Kernel Improper Check for Unusual or Exceptional Conditions Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-18T00:00:00.000Z",
-    "cves": [
-      "CVE-2025-39682"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Linux KernelのTLS受信処理において、特殊な状態や例外的な状態の確認が不適切であるという問題(CVE-2025-39682)があります。rx_listから取り出されたゼロ長のレコードがrecvmsg()によるレコードタイプの処理を回避し、後続のTLSレコードが誤ったゼロコピーおよびキューイングの前提で処理されるおそれがあります。影響を受ける製品はLinux Kernelで、サポート終了(EoL/EoS)となっている製品が含まれる可能性があります。",
       "origin": "ai",
       "model": "claude-sonnet-5-5",
       "generatedAt": "2026-11-07T16:05:31.182Z"
