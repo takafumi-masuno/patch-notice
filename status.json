@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T22:09:47.935Z",
+  "fetchedAt": "2026-12-18T05:29:58.444Z",
   "sources": [
     {
       "id": "kev",
@@ -21,25 +21,25 @@
       "id": "jpcert",
       "name": "JPCERT/CC",
       "ok": true,
-      "notModified": true,
-      "entries": 0,
+      "notModified": false,
+      "entries": 6,
       "items": 12
     },
     {
       "id": "ipa",
       "name": "IPA",
       "ok": true,
-      "notModified": true,
-      "entries": 0,
-      "items": 17
+      "notModified": false,
+      "entries": 30,
+      "items": 18
     },
     {
       "id": "jvn",
       "name": "JVN",
       "ok": true,
-      "notModified": true,
-      "entries": 0,
-      "items": 105
+      "notModified": false,
+      "entries": 20,
+      "items": 106
     },
     {
       "id": "kubernetes",
@@ -54,8 +54,8 @@
       "name": "Chrome Releases",
       "ok": true,
       "notModified": false,
-      "entries": 2,
-      "items": 9
+      "entries": 3,
+      "items": 10
     },
     {
       "id": "windows-monthly",
@@ -101,8 +101,8 @@
       "id": "wordpress",
       "name": "WordPress",
       "ok": true,
-      "notModified": false,
-      "entries": 10,
+      "notModified": true,
+      "entries": 0,
       "items": 5
     }
   ],
@@ -114,6 +114,6 @@
     "errors": 3,
     "pending": 39,
     "costUsd": 0,
-    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci84aEo3RHVLKKECGKxik\"}"
+    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8e93QD95UGsuXUpyv21\"}"
   }
 }
