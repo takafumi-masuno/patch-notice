@@ -1,5 +1,24 @@
 [
   {
+    "id": "5cb20523de236dd2",
+    "source": "jpcert",
+    "product": "nodejs",
+    "title": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起 (公開)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260041.html",
+    "publishedAt": "2026-12-18T06:31:00.000Z",
+    "cves": [
+      "CVE-2026-143945"
+    ],
+    "cveCount": 1,
+    "exploited": false,
+    "urgency": "action",
+    "urgencyReasons": [
+      "国内機関の注意喚起"
+    ],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
     "id": "0c38bb21bb687173",
     "source": "jvn",
     "product": "other",
@@ -89,6 +108,26 @@
     "exploited": false,
     "urgency": "action",
     "urgencyReasons": [
+      "国内機関の注意喚起"
+    ],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "eb0cc649e85ba905",
+    "source": "ipa",
+    "product": "cisco",
+    "title": "Cisco Secure Firewall ASAおよびCisco Secure FTDの脆弱性対策について(CVE-2026-131524)",
+    "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html",
+    "publishedAt": "2026-12-17T15:00:00.000Z",
+    "cves": [
+      "CVE-2026-131524"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "関連する CVE が KEV に掲載",
       "国内機関の注意喚起"
     ],
     "audience": "it",
