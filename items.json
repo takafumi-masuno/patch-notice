@@ -34,6 +34,196 @@
     "treatment": "title-link"
   },
   {
+    "id": "6d94dc106af26cb5",
+    "source": "kev",
+    "product": "other",
+    "title": "Acronis Backup Improper Authorization Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-152070"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "13fbf4dcb95475cb",
+    "source": "kev",
+    "product": "other",
+    "title": "Acronis Backup OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-152079"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "89763f6f6641b110",
+    "source": "kev",
+    "product": "other",
+    "title": "Mitel MiCollab OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-146888"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "3161baa397571db3",
+    "source": "kev",
+    "product": "other",
+    "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-146879"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "138c90d3c9072ed7",
+    "source": "kev",
+    "product": "other",
+    "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-146868"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "d47f91b921f4a70b",
+    "source": "kev",
+    "product": "other",
+    "title": "Mitel MiCollab OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-146859"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "779edb9839dd9db1",
+    "source": "kev",
+    "product": "other",
+    "title": "Mitel MiCollab SQL Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-146857"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "fc0515529241425b",
+    "source": "kev",
+    "product": "other",
+    "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-155117"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "8ca95fba0b6016e0",
+    "source": "kev",
+    "product": "other",
+    "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-155111"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "0d9feb2a0b1accb1",
+    "source": "kev",
+    "product": "other",
+    "title": "Mitel MiCollab OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-155112"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
     "id": "99a003aaf2ad9fd1",
     "source": "jvn",
     "product": "other",
