@@ -1,5 +1,73 @@
 [
   {
+    "id": "d066168695c77de5",
+    "source": "kubernetes",
+    "product": "kubernetes",
+    "title": "CVE-2026-153061",
+    "url": "https://github.com/kubernetes/kubernetes/issues/145137",
+    "publishedAt": "2026-12-19T00:01:10.000Z",
+    "cves": [
+      "CVE-2026-153061"
+    ],
+    "cveCount": 1,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "ed78a0ddff8475e7",
+    "source": "kubernetes",
+    "product": "kubernetes",
+    "title": "CVE-2026-153060",
+    "url": "https://github.com/kubernetes/kubernetes/issues/145136",
+    "publishedAt": "2026-12-19T00:01:09.000Z",
+    "cves": [
+      "CVE-2026-153060"
+    ],
+    "cveCount": 1,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "de89f8c8c7f868dd",
+    "source": "kubernetes",
+    "product": "kubernetes",
+    "title": "CVE-2026-153059",
+    "url": "https://github.com/kubernetes/kubernetes/issues/145135",
+    "publishedAt": "2026-12-19T00:01:08.000Z",
+    "cves": [
+      "CVE-2026-153059"
+    ],
+    "cveCount": 1,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "85ce2aee08c2d334",
+    "source": "kubernetes",
+    "product": "kubernetes",
+    "title": "CVE-2026-150035",
+    "url": "https://github.com/kubernetes/kubernetes/issues/145134",
+    "publishedAt": "2026-12-19T00:01:07.000Z",
+    "cves": [
+      "CVE-2026-150035"
+    ],
+    "cveCount": 1,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
     "id": "5cb20523de236dd2",
     "source": "jpcert",
     "product": "nodejs",
