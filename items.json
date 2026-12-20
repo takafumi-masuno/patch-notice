@@ -7860,30 +7860,5 @@
       "model": "claude-sonnet-5-5",
       "generatedAt": "2026-11-07T16:05:31.182Z"
     }
-  },
-  {
-    "id": "614b24e8eaac55d1",
-    "source": "kev",
-    "product": "other",
-    "title": "Zyxel GS1900 Series Switches Stack-Based Buffer Overflow Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-21T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-7273"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Zyxel GS1900シリーズスイッチのCGIプログラムに、スタックベースのバッファオーバーフローの脆弱性(CVE-2026-7273)があります。LAN上の認証されていない攻撃者が、細工したHTTPリクエストを送信することで、OSコマンドを実行できる可能性があります。影響を受ける製品はZyxel GS1900シリーズスイッチです。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
   }
 ]

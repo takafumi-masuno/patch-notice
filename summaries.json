@@ -675,12 +675,5 @@
     "text": "Check Point Security Gateway と Check Point Spark Firewall で、Site to Site VPN または Remote Access VPN を使用している場合に、証明書の検証が不適切になる脆弱性(CVE-2026-85102)があります。認証されていないリモートの攻撃者が、Gateway 上で任意のコードを実行できるおそれがあります。影響を受ける製品は Check Point Security Gateway と Check Point Spark Firewall です。",
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "614b24e8eaac55d1": {
-    "hash": "bad1ba03fbe18780",
-    "attempts": 1,
-    "text": "Zyxel GS1900シリーズスイッチのCGIプログラムに、スタックベースのバッファオーバーフローの脆弱性(CVE-2026-7273)があります。LAN上の認証されていない攻撃者が、細工したHTTPリクエストを送信することで、OSコマンドを実行できる可能性があります。影響を受ける製品はZyxel GS1900シリーズスイッチです。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
   }
 }
