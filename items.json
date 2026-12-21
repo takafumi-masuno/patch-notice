@@ -1,5 +1,35 @@
 [
   {
+    "id": "0c870bfd7bb7e946",
+    "source": "jvn",
+    "product": "other",
+    "title": "mackerel-agentにおけるアクセス制限不備の脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU96673373/",
+    "publishedAt": "2026-12-21T03:30:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "e9e5147b052f00d0",
+    "source": "jvn",
+    "product": "other",
+    "title": "Cente MQTTcにおける境界外読み取りの脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU99894117/",
+    "publishedAt": "2026-12-21T01:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
     "id": "d066168695c77de5",
     "source": "kubernetes",
     "product": "kubernetes",
@@ -7760,105 +7790,5 @@
     ],
     "audience": "it",
     "treatment": "facts"
-  },
-  {
-    "id": "e7c9601555db3eff",
-    "source": "kev",
-    "product": "other",
-    "title": "Arista VeloCloud Orchestrator Improper Input Validation Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-22T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-93952"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Arista VeloCloud Orchestrator (VCO) のオンプレミス版に、不適切な入力検証の脆弱性(CVE-2026-93952)があります。リモートの攻撃者が内部の特権機能にアクセスし、VCO のホストに影響を及ぼすおそれがあります。悪用に成功すると、オーケストレーターおよびそこで管理されるデータの機密性、完全性、可用性が損なわれるおそれがあります。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
-  },
-  {
-    "id": "f950a647b1b7d6ac",
-    "source": "kev",
-    "product": "other",
-    "title": "F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-22T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-94127"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "F5 BIG-IP APM に、仮想サーバーにアクセスポリシーと OAuth プロファイルが設定されている場合にヒープベースのバッファオーバーフローが発生する脆弱性(CVE-2026-94127)があります。認証を受けていない攻撃者が、リモートでコードを実行できるおそれがあります。影響を受ける製品は F5 BIG-IP APM です。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
-  },
-  {
-    "id": "1f79dc04e4dfa430",
-    "source": "kev",
-    "product": "other",
-    "title": "Check Point Multiple Products Path Traversal Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-22T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-93616"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Check Point の複数製品にパストラバーサルの脆弱性があります。認証されていない攻撃者が任意のスクリプトをアップロードして実行できるおそれがあります。影響を受ける製品は、Security Management Server、Multi-Domain Security Management Server、Log Server、Multi-Domain Log Server、SmartEvent です。(CVE-2026-93616)",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
-  },
-  {
-    "id": "e4dbb0fe29d1aaa6",
-    "source": "kev",
-    "product": "other",
-    "title": "Check Point Multiple Products Improper Certificate Validation Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-22T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-85102"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Check Point Security Gateway と Check Point Spark Firewall で、Site to Site VPN または Remote Access VPN を使用している場合に、証明書の検証が不適切になる脆弱性(CVE-2026-85102)があります。認証されていないリモートの攻撃者が、Gateway 上で任意のコードを実行できるおそれがあります。影響を受ける製品は Check Point Security Gateway と Check Point Spark Firewall です。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
   }
 ]

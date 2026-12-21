@@ -647,33 +647,5 @@
     "text": "Adobe Commerce と Magento に、不適切な認可(Incorrect Authorization)の脆弱性があります。攻撃者がこの脆弱性を利用すると、ユーザーの操作なしに、機密性の高いリソースへの昇格したアクセス権を得られるおそれがあります。影響を受ける製品は Adobe Commerce と Magento で、CVE-2026-71362 として識別されています。",
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-14T06:32:16.948Z"
-  },
-  "e7c9601555db3eff": {
-    "hash": "fae47f7f07b5079b",
-    "attempts": 1,
-    "text": "Arista VeloCloud Orchestrator (VCO) のオンプレミス版に、不適切な入力検証の脆弱性(CVE-2026-93952)があります。リモートの攻撃者が内部の特権機能にアクセスし、VCO のホストに影響を及ぼすおそれがあります。悪用に成功すると、オーケストレーターおよびそこで管理されるデータの機密性、完全性、可用性が損なわれるおそれがあります。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "f950a647b1b7d6ac": {
-    "hash": "a394ab896d8e6ef7",
-    "attempts": 1,
-    "text": "F5 BIG-IP APM に、仮想サーバーにアクセスポリシーと OAuth プロファイルが設定されている場合にヒープベースのバッファオーバーフローが発生する脆弱性(CVE-2026-94127)があります。認証を受けていない攻撃者が、リモートでコードを実行できるおそれがあります。影響を受ける製品は F5 BIG-IP APM です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "1f79dc04e4dfa430": {
-    "hash": "28cbaf169e5dc8ba",
-    "attempts": 1,
-    "text": "Check Point の複数製品にパストラバーサルの脆弱性があります。認証されていない攻撃者が任意のスクリプトをアップロードして実行できるおそれがあります。影響を受ける製品は、Security Management Server、Multi-Domain Security Management Server、Log Server、Multi-Domain Log Server、SmartEvent です。(CVE-2026-93616)",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "e4dbb0fe29d1aaa6": {
-    "hash": "f70069b73b8d6d32",
-    "attempts": 1,
-    "text": "Check Point Security Gateway と Check Point Spark Firewall で、Site to Site VPN または Remote Access VPN を使用している場合に、証明書の検証が不適切になる脆弱性(CVE-2026-85102)があります。認証されていないリモートの攻撃者が、Gateway 上で任意のコードを実行できるおそれがあります。影響を受ける製品は Check Point Security Gateway と Check Point Spark Firewall です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
   }
 }
