@@ -7771,24 +7771,5 @@
       "model": "claude-sonnet-5-5",
       "generatedAt": "2026-11-14T06:32:16.948Z"
     }
-  },
-  {
-    "id": "d0f2d3729b8c17b3",
-    "source": "wordpress",
-    "product": "wordpress",
-    "title": "WordPress 7.1.2 Release",
-    "url": "https://wordpress.org/news/2026/09/wordpress-7-1-2-release/",
-    "publishedAt": "2026-09-22T14:01:20.000Z",
-    "cves": [
-      "CVE-2026-87902"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "関連する CVE が KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "facts"
   }
 ]

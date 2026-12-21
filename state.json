@@ -1,8 +1,8 @@
 {
   "http": {
     "https://www.jpcert.or.jp/rss/jpcert.rdf": {
-      "etag": "\"5066-6631d25f0bf80\"",
-      "lastModified": "Mon, 21 Dec 2026 04:18:22 GMT"
+      "etag": "\"5066-6631f1897c700\"",
+      "lastModified": "Mon, 21 Dec 2026 06:37:48 GMT"
     },
     "https://blog.mozilla.org/security/feed/": {
       "etag": "W/\"69d421e4d5682a20eb147580ef4c46a7\"",
@@ -16,12 +16,12 @@
       "lastModified": "Fri, 18 Dec 2026 08:32:55 GMT"
     },
     "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/feed.xml": {
-      "etag": "W/\"c999b649051530ef46100751db5e0fec-ssl\""
+      "etag": "W/\"3756052ec88227ffdfc5e3786b498282-ssl\""
     },
     "https://slack.com/release-notes/mac/rss": {},
     "https://www.php.net/feed.atom": {
-      "etag": "W/\"174f44-6631e03c51a44\"",
-      "lastModified": "Mon, 21 Dec 2026 05:20:23 GMT"
+      "etag": "W/\"174f44-663264252a016\"",
+      "lastModified": "Mon, 21 Dec 2026 15:10:32 GMT"
     },
     "https://nodejs.org/en/feed/vulnerability.xml": {},
     "https://slack.com/release-notes/windows/rss": {},
@@ -29,7 +29,7 @@
       "lastModified": "Thu, 17 Dec 2026 17:11:19 GMT"
     },
     "https://chromereleases.googleblog.com/feeds/posts/default": {
-      "lastModified": "Sun, 20 Dec 2026 00:12:00 GMT"
+      "lastModified": "Mon, 21 Dec 2026 10:28:23 GMT"
     }
   },
   "kevCves": [
