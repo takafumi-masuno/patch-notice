@@ -1,5 +1,74 @@
 [
   {
+    "id": "ed85a0e32a28180a",
+    "source": "jvn",
+    "product": "other",
+    "title": "Movable Typeにおける複数の脆弱性",
+    "url": "https://jvn.jp/jp/JVN87281170/",
+    "publishedAt": "2026-12-22T09:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "672896572a298124",
+    "source": "jpcert",
+    "product": "other",
+    "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (公開)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+    "publishedAt": "2026-12-22T06:58:00.000Z",
+    "cves": [
+      "CVE-2026-139968",
+      "CVE-2026-144980",
+      "CVE-2026-150519",
+      "CVE-2026-154040"
+    ],
+    "cveCount": 4,
+    "exploited": false,
+    "urgency": "action",
+    "urgencyReasons": [
+      "国内機関の注意喚起"
+    ],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "7ca76210df2b21a8",
+    "source": "jvn",
+    "product": "wordpress",
+    "title": "WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性",
+    "url": "https://jvn.jp/jp/JVN76673568/",
+    "publishedAt": "2026-12-22T03:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "d5d5eb94fc5de502",
+    "source": "ipa",
+    "product": "other",
+    "title": "「Movable Type」における複数の脆弱性について（JVN#87281170）",
+    "url": "https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html",
+    "publishedAt": "2026-12-21T15:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "action",
+    "urgencyReasons": [
+      "国内機関の注意喚起"
+    ],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
     "id": "0c870bfd7bb7e946",
     "source": "jvn",
     "product": "other",
