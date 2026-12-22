@@ -52,6 +52,44 @@
     "treatment": "title-link"
   },
   {
+    "id": "2f5bff9c441294c4",
+    "source": "kev",
+    "product": "other",
+    "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-138442"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "f055db18e7e79920",
+    "source": "kev",
+    "product": "apple",
+    "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-145459"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "both",
+    "treatment": "ai-summary"
+  },
+  {
     "id": "d5d5eb94fc5de502",
     "source": "ipa",
     "product": "other",
