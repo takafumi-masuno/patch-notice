@@ -7858,50 +7858,5 @@
     "urgencyReasons": [],
     "audience": "it",
     "treatment": "facts"
-  },
-  {
-    "id": "0f1f76ac71036efc",
-    "source": "php",
-    "product": "php",
-    "title": "PHP 8.2.34 Released!",
-    "url": "https://www.php.net/index.php#2026-09-24-4",
-    "publishedAt": "2026-09-24T13:53:04.000Z",
-    "cves": [],
-    "cveCount": 0,
-    "exploited": false,
-    "urgency": "normal",
-    "urgencyReasons": [],
-    "audience": "it",
-    "treatment": "facts"
-  },
-  {
-    "id": "5902fb026940c87a",
-    "source": "php",
-    "product": "php",
-    "title": "PHP 8.5.11 Released!",
-    "url": "https://www.php.net/index.php#2026-09-24-3",
-    "publishedAt": "2026-09-24T11:40:51.000Z",
-    "cves": [],
-    "cveCount": 0,
-    "exploited": false,
-    "urgency": "normal",
-    "urgencyReasons": [],
-    "audience": "it",
-    "treatment": "facts"
-  },
-  {
-    "id": "9a51e99c191a0203",
-    "source": "php",
-    "product": "php",
-    "title": "PHP 8.3.35 Released!",
-    "url": "https://www.php.net/index.php#2026-09-24-2",
-    "publishedAt": "2026-09-24T09:51:44.000Z",
-    "cves": [],
-    "cveCount": 0,
-    "exploited": false,
-    "urgency": "normal",
-    "urgencyReasons": [],
-    "audience": "it",
-    "treatment": "facts"
   }
 ]
