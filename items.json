@@ -1,5 +1,80 @@
 [
   {
+    "id": "2ee57ebf952a81cb",
+    "source": "jvn",
+    "product": "other",
+    "title": "GROWIにおける情報漏えいの脆弱性",
+    "url": "https://jvn.jp/jp/JVN29322985/",
+    "publishedAt": "2026-12-23T05:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "c02de7c040c383b6",
+    "source": "jvn",
+    "product": "other",
+    "title": "キーエンス製Safety Device ConfiguratorにおけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU92853521/",
+    "publishedAt": "2026-12-23T04:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "67c19153a5d6b8ef",
+    "source": "jvn",
+    "product": "other",
+    "title": "EC-CUBE 3系における代替パスまたはチャネルを使用した認証回避の脆弱性",
+    "url": "https://jvn.jp/jp/JVN03446866/",
+    "publishedAt": "2026-12-23T03:00:15.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "d1520545c242564a",
+    "source": "jvn",
+    "product": "wordpress",
+    "title": "WordPress用プラグインNinja Formsにおける複数の脆弱性",
+    "url": "https://jvn.jp/jp/JVN15964389/",
+    "publishedAt": "2026-12-23T03:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "974d5529e0da4fa6",
+    "source": "jvn",
+    "product": "other",
+    "title": "OpenSSLの脆弱性に関するアップデート（2026年12月22日）",
+    "url": "https://jvn.jp/vu/JVNVU99579794/",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
     "id": "ed85a0e32a28180a",
     "source": "jvn",
     "product": "other",
@@ -7828,55 +7903,5 @@
     "urgencyReasons": [],
     "audience": "it",
     "treatment": "facts"
-  },
-  {
-    "id": "2db4a75bb734488e",
-    "source": "kev",
-    "product": "other",
-    "title": "WSO2 Multiple Products Path Traversal Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-24T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-5430"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "WSO2 API Control Plane、API Manager、Traffic Manager、Universal Gateway にパストラバーサルの脆弱性(CVE-2026-5430)があります。この問題により、ファイルの無制限なアップロードが可能となるおそれがあります。その結果、リモートコード実行につながるおそれがあります。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-14T06:32:16.948Z"
-    }
-  },
-  {
-    "id": "9ce4928278f27562",
-    "source": "kev",
-    "product": "adobe",
-    "title": "Adobe Commerce and Magento Incorrect Authorization Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-24T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-71362"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Adobe Commerce と Magento に、不適切な認可(Incorrect Authorization)の脆弱性があります。攻撃者がこの脆弱性を利用すると、ユーザーの操作なしに、機密性の高いリソースへの昇格したアクセス権を得られるおそれがあります。影響を受ける製品は Adobe Commerce と Magento で、CVE-2026-71362 として識別されています。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-14T06:32:16.948Z"
-    }
   }
 ]

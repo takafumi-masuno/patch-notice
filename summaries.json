@@ -633,19 +633,5 @@
     "text": "WordPress Core にリモートファイルインクルードの脆弱性(CVE-2026-87902)があります。認証されていない攻撃者が、ページテンプレートの解決処理で、有効なテーマのディレクトリ外にある読み取り可能な任意のローカル `.php` ファイルを読み込ませることができ、リモートコード実行につながるおそれがあります。影響を受ける製品は WordPress Core です。",
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "2db4a75bb734488e": {
-    "hash": "a83199f4444f1796",
-    "attempts": 1,
-    "text": "WSO2 API Control Plane、API Manager、Traffic Manager、Universal Gateway にパストラバーサルの脆弱性(CVE-2026-5430)があります。この問題により、ファイルの無制限なアップロードが可能となるおそれがあります。その結果、リモートコード実行につながるおそれがあります。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-14T06:32:16.948Z"
-  },
-  "9ce4928278f27562": {
-    "hash": "20de1e5c272de01e",
-    "attempts": 1,
-    "text": "Adobe Commerce と Magento に、不適切な認可(Incorrect Authorization)の脆弱性があります。攻撃者がこの脆弱性を利用すると、ユーザーの操作なしに、機密性の高いリソースへの昇格したアクセス権を得られるおそれがあります。影響を受ける製品は Adobe Commerce と Magento で、CVE-2026-71362 として識別されています。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-14T06:32:16.948Z"
   }
 }
