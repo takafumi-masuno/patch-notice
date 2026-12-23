@@ -60,6 +60,82 @@
     "treatment": "title-link"
   },
   {
+    "id": "9de7b417cf74bf23",
+    "source": "kev",
+    "product": "other",
+    "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-156442"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "37581211aa3838b9",
+    "source": "kev",
+    "product": "other",
+    "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-156441"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "f876158d615b33da",
+    "source": "kev",
+    "product": "other",
+    "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-125615"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "e77639810c7ce468",
+    "source": "kev",
+    "product": "other",
+    "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-144980"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
     "id": "974d5529e0da4fa6",
     "source": "jvn",
     "product": "other",
@@ -103,9 +179,10 @@
       "CVE-2026-154040"
     ],
     "cveCount": 4,
-    "exploited": false,
+    "exploited": true,
     "urgency": "action",
     "urgencyReasons": [
+      "関連する CVE が KEV に掲載",
       "国内機関の注意喚起"
     ],
     "audience": "it",
@@ -1796,9 +1873,10 @@
       "CVE-2026-125615"
     ],
     "cveCount": 1,
-    "exploited": false,
+    "exploited": true,
     "urgency": "action",
     "urgencyReasons": [
+      "関連する CVE が KEV に掲載",
       "国内機関の注意喚起"
     ],
     "audience": "it",
@@ -7843,20 +7921,5 @@
       "model": "claude-sonnet-5-5",
       "generatedAt": "2026-11-07T16:05:31.182Z"
     }
-  },
-  {
-    "id": "f15c544b80b7179c",
-    "source": "php",
-    "product": "php",
-    "title": "PHP 8.4.26 Released!",
-    "url": "https://www.php.net/index.php#2026-09-24-5",
-    "publishedAt": "2026-09-24T15:26:06.000Z",
-    "cves": [],
-    "cveCount": 0,
-    "exploited": false,
-    "urgency": "normal",
-    "urgencyReasons": [],
-    "audience": "it",
-    "treatment": "facts"
   }
 ]
