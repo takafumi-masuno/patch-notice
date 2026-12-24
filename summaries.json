@@ -612,26 +612,5 @@
     "text": "Citrix NetScaler ADC および NetScaler Gateway に、不適切な入力検証の脆弱性(CVE-2026-88771)があります。認証されていない攻撃者が任意のコマンドを実行できるおそれがあります。影響を受ける製品は Citrix NetScaler ADC と NetScaler Gateway です。",
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "55d86c6d4fa552d9": {
-    "hash": "104c6efeb88f43b3",
-    "attempts": 1,
-    "text": "MikroTik RouterOS に、動作ワークフローの不適切な強制(improper enforcement of behavioral workflow)に関する脆弱性(CVE-2026-67279)があります。認証されていないクライアントがセッションチャネルを開き、exec リクエストを送信できるおそれがあります。この脆弱性は連鎖させることで、CVE-2026-86060 を認証なしで悪用できる状態になるおそれがあります。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "0540d726361bd0b4": {
-    "hash": "b926414f6a2c105a",
-    "attempts": 1,
-    "text": "Microsoft SharePoint にコードインジェクションの脆弱性（CVE-2026-65660）があります。認可された攻撃者がネットワーク経由でコードを実行できるおそれがあります。影響を受ける製品は Microsoft SharePoint です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "78e49010c82b8a95": {
-    "hash": "a4f5dd2c1a18e2cb",
-    "attempts": 1,
-    "text": "WordPress Core にリモートファイルインクルードの脆弱性(CVE-2026-87902)があります。認証されていない攻撃者が、ページテンプレートの解決処理で、有効なテーマのディレクトリ外にある読み取り可能な任意のローカル `.php` ファイルを読み込ませることができ、リモートコード実行につながるおそれがあります。影響を受ける製品は WordPress Core です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
   }
 }
