@@ -20,8 +20,8 @@
     },
     "https://slack.com/release-notes/mac/rss": {},
     "https://www.php.net/feed.atom": {
-      "etag": "W/\"174f44-663617cedb089\"",
-      "lastModified": "Thu, 24 Dec 2026 13:50:19 GMT"
+      "etag": "W/\"174f44-66368e463edef\"",
+      "lastModified": "Thu, 24 Dec 2026 22:40:19 GMT"
     },
     "https://nodejs.org/en/feed/vulnerability.xml": {},
     "https://slack.com/release-notes/windows/rss": {},
@@ -29,7 +29,7 @@
       "lastModified": "Thu, 17 Dec 2026 17:11:19 GMT"
     },
     "https://chromereleases.googleblog.com/feeds/posts/default": {
-      "lastModified": "Wed, 23 Dec 2026 22:55:18 GMT"
+      "lastModified": "Thu, 24 Dec 2026 19:41:35 GMT"
     }
   },
   "kevCves": [

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T14:03:48.979Z",
+  "fetchedAt": "2026-12-24T22:59:45.525Z",
   "sources": [
     {
       "id": "kev",
@@ -21,8 +21,8 @@
       "id": "jpcert",
       "name": "JPCERT/CC",
       "ok": true,
-      "notModified": false,
-      "entries": 6,
+      "notModified": true,
+      "entries": 0,
       "items": 14
     },
     {
@@ -37,16 +37,16 @@
       "id": "jvn",
       "name": "JVN",
       "ok": true,
-      "notModified": false,
-      "entries": 20,
+      "notModified": true,
+      "entries": 0,
       "items": 116
     },
     {
       "id": "kubernetes",
       "name": "Kubernetes",
       "ok": true,
-      "notModified": false,
-      "entries": 102,
+      "notModified": true,
+      "entries": 0,
       "items": 8
     },
     {
@@ -114,6 +114,6 @@
     "errors": 3,
     "pending": 55,
     "costUsd": 0,
-    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiLgBCvXMY2FFBNZhNBVi\"}"
+    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMP3bxApLASGKXYmyzXd\"}"
   }
 }
