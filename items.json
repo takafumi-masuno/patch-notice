@@ -1,5 +1,35 @@
 [
   {
+    "id": "013aec3238026da7",
+    "source": "jvn",
+    "product": "other",
+    "title": "Androidアプリ「JPKI利用者ソフト」における入力リストによる制限が不十分な脆弱性",
+    "url": "https://jvn.jp/jp/JVN42431444/",
+    "publishedAt": "2026-12-25T03:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "b79a2d8e0c131554",
+    "source": "jvn",
+    "product": "apple",
+    "title": "Sleipnir Mobile for iPhone / iPadのユーザーインターフェースにおいて偽のアドレスバーなどが表示される脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU92356658/",
+    "publishedAt": "2026-12-25T01:00:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "both",
+    "treatment": "title-link"
+  },
+  {
     "id": "672896572a298124",
     "source": "jpcert",
     "product": "other",
