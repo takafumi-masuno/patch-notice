@@ -7819,26 +7819,5 @@
       "model": "claude-sonnet-5-5",
       "generatedAt": "2026-11-07T16:05:31.182Z"
     }
-  },
-  {
-    "id": "d9ce53da25a639c8",
-    "source": "ipa",
-    "product": "citrix",
-    "title": "NetScaler ADCおよびNetScaler Gatewayの脆弱性について(CVE-2026-88771、CVE-2026-88772等)",
-    "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20260928.html",
-    "publishedAt": "2026-09-27T15:00:00.000Z",
-    "cves": [
-      "CVE-2026-88771",
-      "CVE-2026-88772"
-    ],
-    "cveCount": 2,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "関連する CVE が KEV に掲載",
-      "国内機関の注意喚起"
-    ],
-    "audience": "it",
-    "treatment": "title-link"
   }
 ]
