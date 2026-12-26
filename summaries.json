@@ -598,19 +598,5 @@
     "text": "Apple の iOS、macOS、iPadOS に含まれる CoreGraphics に、境界外書き込み(Out-of-Bounds Write)の脆弱性があります(CVE-2026-86950)。この脆弱性により、任意のコードが実行されるおそれがあります。影響を受ける製品は Apple iOS、macOS、iPadOS です。",
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "54a888c0cd0bbb4b": {
-    "hash": "dcc6153539892b1b",
-    "attempts": 2,
-    "text": "Citrix NetScaler ADC および NetScaler Gateway に、メモリバッファの範囲内での操作の不適切な制限(CVE-2026-88772)に関する脆弱性があります。この脆弱性により、リモートからのコード実行やサービス拒否(DoS)が引き起こされるおそれがあります。影響を受ける製品は Citrix NetScaler ADC と NetScaler Gateway です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T23:42:01.559Z"
-  },
-  "d829d5e96527cced": {
-    "hash": "cb68fded3f675f49",
-    "attempts": 1,
-    "text": "Citrix NetScaler ADC および NetScaler Gateway に、不適切な入力検証の脆弱性(CVE-2026-88771)があります。認証されていない攻撃者が任意のコマンドを実行できるおそれがあります。影響を受ける製品は Citrix NetScaler ADC と NetScaler Gateway です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
   }
 }
