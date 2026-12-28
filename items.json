@@ -1,5 +1,35 @@
 [
   {
+    "id": "1ae810cc324be1e1",
+    "source": "jvn",
+    "product": "other",
+    "title": "GROWIにおける権限チェックの欠如の脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU91629745/",
+    "publishedAt": "2026-12-28T03:15:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
+    "id": "f78462c5d278bfd0",
+    "source": "jvn",
+    "product": "other",
+    "title": "Tera Termおよび同梱のプラグインにおける複数の脆弱性",
+    "url": "https://jvn.jp/jp/JVN95360045/",
+    "publishedAt": "2026-12-28T02:45:00.000Z",
+    "cves": [],
+    "cveCount": 0,
+    "exploited": false,
+    "urgency": "normal",
+    "urgencyReasons": [],
+    "audience": "it",
+    "treatment": "title-link"
+  },
+  {
     "id": "013aec3238026da7",
     "source": "jvn",
     "product": "other",
@@ -2711,21 +2741,6 @@
     "title": "日医標準レセプトソフトWebORCAオンプレ版における複数の脆弱性",
     "url": "https://jvn.jp/jp/JVN41107759/",
     "publishedAt": "2026-12-08T03:00:15.000Z",
-    "cves": [],
-    "cveCount": 0,
-    "exploited": false,
-    "urgency": "normal",
-    "urgencyReasons": [],
-    "audience": "it",
-    "treatment": "title-link"
-  },
-  {
-    "id": "f78462c5d278bfd0",
-    "source": "jvn",
-    "product": "other",
-    "title": "Tera Termにおける複数の脆弱性",
-    "url": "https://jvn.jp/jp/JVN95360045/",
-    "publishedAt": "2026-12-08T03:00:00.000Z",
     "cves": [],
     "cveCount": 0,
     "exploited": false,
@@ -7790,31 +7805,6 @@
     "treatment": "ai-summary",
     "summary": {
       "text": "Cisco Catalyst SD-WAN Manager に、HTTP リクエスト内の URI エンコードの扱いが不適切であることに起因する hex encoding の脆弱性(CVE-2026-76504)があります。認証されていないリモートの攻撃者が、admin ユーザーの権限で影響を受けるシステムにアクセスできるおそれがあります。影響を受ける製品は Cisco Catalyst SD-WAN Manager です。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
-  },
-  {
-    "id": "b468ce0a66c911cc",
-    "source": "kev",
-    "product": "apple",
-    "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-09-29T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-86950"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "both",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Apple の iOS、macOS、iPadOS に含まれる CoreGraphics に、境界外書き込み(Out-of-Bounds Write)の脆弱性があります(CVE-2026-86950)。この脆弱性により、任意のコードが実行されるおそれがあります。影響を受ける製品は Apple iOS、macOS、iPadOS です。",
       "origin": "ai",
       "model": "claude-sonnet-5-5",
       "generatedAt": "2026-11-07T16:05:31.182Z"

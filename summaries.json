@@ -591,12 +591,5 @@
     "text": "Cisco Catalyst SD-WAN Manager に、HTTP リクエスト内の URI エンコードの扱いが不適切であることに起因する hex encoding の脆弱性(CVE-2026-76504)があります。認証されていないリモートの攻撃者が、admin ユーザーの権限で影響を受けるシステムにアクセスできるおそれがあります。影響を受ける製品は Cisco Catalyst SD-WAN Manager です。",
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "b468ce0a66c911cc": {
-    "hash": "20f9729332326daa",
-    "attempts": 1,
-    "text": "Apple の iOS、macOS、iPadOS に含まれる CoreGraphics に、境界外書き込み(Out-of-Bounds Write)の脆弱性があります(CVE-2026-86950)。この脆弱性により、任意のコードが実行されるおそれがあります。影響を受ける製品は Apple iOS、macOS、iPadOS です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
   }
 }
