@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-28T06:46:23.845Z",
+  "fetchedAt": "2026-12-28T22:34:02.297Z",
   "sources": [
     {
       "id": "kev",
       "name": "CISA KEV",
       "ok": true,
       "notModified": false,
-      "entries": 1867,
-      "items": 140
+      "entries": 1870,
+      "items": 143
     },
     {
       "id": "mozilla",
@@ -21,8 +21,8 @@
       "id": "jpcert",
       "name": "JPCERT/CC",
       "ok": true,
-      "notModified": false,
-      "entries": 6,
+      "notModified": true,
+      "entries": 0,
       "items": 14
     },
     {
@@ -37,8 +37,8 @@
       "id": "jvn",
       "name": "JVN",
       "ok": true,
-      "notModified": false,
-      "entries": 20,
+      "notModified": true,
+      "entries": 0,
       "items": 119
     },
     {
@@ -112,8 +112,8 @@
     "rejected": 0,
     "refused": 0,
     "errors": 3,
-    "pending": 55,
+    "pending": 58,
     "costUsd": 0,
-    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiTg4DpRx4HwLqYRr6xrK\"}"
+    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUvKVwbXemz1RLDX31Fu\"}"
   }
 }

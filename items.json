@@ -30,6 +30,63 @@
     "treatment": "title-link"
   },
   {
+    "id": "045f82264eebf05f",
+    "source": "kev",
+    "product": "other",
+    "title": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-28T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-152654"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "e6ff5770d4ef1e11",
+    "source": "kev",
+    "product": "other",
+    "title": "Six Apart Movable Type Code Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-28T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-139968"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "515f7f7f9dbb76df",
+    "source": "kev",
+    "product": "other",
+    "title": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-28T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-155261"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
     "id": "013aec3238026da7",
     "source": "jvn",
     "product": "other",
