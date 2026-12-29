@@ -1,5 +1,81 @@
 [
   {
+    "id": "73011a5380d72981",
+    "source": "kev",
+    "product": "other",
+    "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-29T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-161211"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "8c6f2f9b7024edcc",
+    "source": "kev",
+    "product": "other",
+    "title": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-29T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-52728"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "eafa75688b77a651",
+    "source": "kev",
+    "product": "other",
+    "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-29T00:00:00.000Z",
+    "cves": [
+      "CVE-2020-15175"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "4470773c2f18fd5d",
+    "source": "kev",
+    "product": "other",
+    "title": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-29T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-149358"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
     "id": "1ae810cc324be1e1",
     "source": "jvn",
     "product": "other",
