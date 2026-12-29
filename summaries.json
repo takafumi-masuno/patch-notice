@@ -584,12 +584,5 @@
     "text": "Fortinet FortiMail に、パストラバーサルと NULL バイト(NULL 文字)の不適切な無害化に関する脆弱性(CVE-2026-104286)があります。認証されていない攻撃者が、細工した HTTP または HTTPS リクエストを送ることで、基盤となるシステム上に任意のファイルを書き込めるおそれがあります。影響を受ける製品は Fortinet FortiMail です。",
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "b6792d6d712a88e7": {
-    "hash": "b1b04a1a042f943a",
-    "attempts": 1,
-    "text": "Cisco Catalyst SD-WAN Manager に、HTTP リクエスト内の URI エンコードの扱いが不適切であることに起因する hex encoding の脆弱性(CVE-2026-76504)があります。認証されていないリモートの攻撃者が、admin ユーザーの権限で影響を受けるシステムにアクセスできるおそれがあります。影響を受ける製品は Cisco Catalyst SD-WAN Manager です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
   }
 }
