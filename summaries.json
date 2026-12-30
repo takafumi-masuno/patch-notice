@@ -577,12 +577,5 @@
     "text": "Zammad GmbH の Zammad にセッション固定(Session Fixation)の脆弱性(CVE-2026-102489)があります。この脆弱性により、zammad ユーザーとしてリモートコード実行が可能になるおそれがあります。この脆弱性は CVE-2026-102490 と連鎖させることができます。",
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "6515f0cddeacb9ab": {
-    "hash": "8b82727057f7083d",
-    "attempts": 1,
-    "text": "Fortinet FortiMail に、パストラバーサルと NULL バイト(NULL 文字)の不適切な無害化に関する脆弱性(CVE-2026-104286)があります。認証されていない攻撃者が、細工した HTTP または HTTPS リクエストを送ることで、基盤となるシステム上に任意のファイルを書き込めるおそれがあります。影響を受ける製品は Fortinet FortiMail です。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
   }
 }

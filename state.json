@@ -16,12 +16,12 @@
       "lastModified": "Tue, 22 Dec 2026 05:03:07 GMT"
     },
     "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/feed.xml": {
-      "etag": "W/\"1f5ef29ff988de44bd176e0abb6b3b68-ssl\""
+      "etag": "W/\"2ead21aba39bf82f28339b6e9c2ce645-ssl\""
     },
     "https://slack.com/release-notes/mac/rss": {},
     "https://www.php.net/feed.atom": {
-      "etag": "W/\"174f44-663cb19b74138\"",
-      "lastModified": "Tue, 29 Dec 2026 19:50:21 GMT"
+      "etag": "W/\"174f44-663d3c32b1a9a\"",
+      "lastModified": "Wed, 30 Dec 2026 06:10:23 GMT"
     },
     "https://nodejs.org/en/feed/vulnerability.xml": {},
     "https://slack.com/release-notes/windows/rss": {},
