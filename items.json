@@ -1,5 +1,163 @@
 [
   {
+    "id": "199b9e80170fb7fe",
+    "source": "kev",
+    "product": "other",
+    "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-107101",
+      "CVE-2026-107105",
+      "CVE-2026-13403"
+    ],
+    "cveCount": 3,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "e1515b990a0d879d",
+    "source": "kev",
+    "product": "other",
+    "title": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-149566"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "5e29834cf0c7ca04",
+    "source": "kev",
+    "product": "other",
+    "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-107101",
+      "CVE-2026-107105",
+      "CVE-2026-13403"
+    ],
+    "cveCount": 3,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "336697ad62537fe5",
+    "source": "kev",
+    "product": "other",
+    "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-107101",
+      "CVE-2026-107105",
+      "CVE-2026-13403"
+    ],
+    "cveCount": 3,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "d89bf00fe4345ed5",
+    "source": "kev",
+    "product": "other",
+    "title": "PaperCut NG/MF Weak Authentication Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-94182"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "3430f947514f5ef5",
+    "source": "kev",
+    "product": "other",
+    "title": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-160616"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "75fbbfaeace0d29b",
+    "source": "kev",
+    "product": "other",
+    "title": "PaperCut MF External Control of File Name or Path Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-160618"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
+    "id": "672e704bcebe9a47",
+    "source": "kev",
+    "product": "other",
+    "title": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-160619"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
     "id": "73011a5380d72981",
     "source": "kev",
     "product": "other",
