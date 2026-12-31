@@ -1,5 +1,24 @@
 [
   {
+    "id": "4327bbe701da901f",
+    "source": "kev",
+    "product": "other",
+    "title": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-31T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-160777"
+    ],
+    "cveCount": 1,
+    "exploited": true,
+    "urgency": "action",
+    "urgencyReasons": [
+      "KEV に掲載"
+    ],
+    "audience": "it",
+    "treatment": "ai-summary"
+  },
+  {
     "id": "199b9e80170fb7fe",
     "source": "kev",
     "product": "other",
