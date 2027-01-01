@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T19:55:03.534Z",
+  "fetchedAt": "2027-01-01T07:03:12.594Z",
   "sources": [
     {
       "id": "kev",
@@ -62,7 +62,7 @@
       "name": "Windows 月例更新日（日付の計算）",
       "ok": true,
       "notModified": false,
-      "entries": 3,
+      "entries": 2,
       "items": 3
     },
     {
@@ -114,6 +114,6 @@
     "errors": 3,
     "pending": 71,
     "costUsd": 0,
-    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaPd6rhW1isoJQwbaxec\"}"
+    "stopped": "api-error: 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibGaD67QSh2d6jWbvdrJ\"}"
   }
 }
