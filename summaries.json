@@ -556,12 +556,5 @@
     "text": "ProFTPD に不適切なアクセス制御の脆弱性(CVE-2015-3306)があります。site cpfr および site cpto コマンドを介して、リモートの攻撃者が任意のファイルの読み取りおよび書き込みを行えるおそれがあります。影響を受ける製品は ProFTPD です。",
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-07T16:05:31.182Z"
-  },
-  "0b396369f86f9fa3": {
-    "hash": "3afbe55178010511",
-    "attempts": 1,
-    "text": "Citrix NetScaler ADC(旧 Citrix ADC)および Citrix NetScaler Gateway(旧 Citrix Gateway)に、メモリバッファの境界内での操作の不適切な制限の脆弱性(CVE-2026-88779)があります。この脆弱性により、サービス拒否(DoS)が引き起こされるおそれがあります。",
-    "model": "claude-sonnet-5-5",
-    "generatedAt": "2026-11-07T16:05:31.182Z"
   }
 }

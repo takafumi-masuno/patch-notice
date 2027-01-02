@@ -7971,30 +7971,5 @@
     ],
     "audience": "it",
     "treatment": "title-link"
-  },
-  {
-    "id": "0b396369f86f9fa3",
-    "source": "kev",
-    "product": "citrix",
-    "title": "Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-10-04T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-88779"
-    ],
-    "cveCount": 1,
-    "exploited": true,
-    "urgency": "action",
-    "urgencyReasons": [
-      "KEV に掲載"
-    ],
-    "audience": "it",
-    "treatment": "ai-summary",
-    "summary": {
-      "text": "Citrix NetScaler ADC(旧 Citrix ADC)および Citrix NetScaler Gateway(旧 Citrix Gateway)に、メモリバッファの境界内での操作の不適切な制限の脆弱性(CVE-2026-88779)があります。この脆弱性により、サービス拒否(DoS)が引き起こされるおそれがあります。",
-      "origin": "ai",
-      "model": "claude-sonnet-5-5",
-      "generatedAt": "2026-11-07T16:05:31.182Z"
-    }
   }
 ]
